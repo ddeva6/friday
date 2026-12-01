@@ -1,10 +1,8 @@
 {
   "code": "NIFTYFINSERVICE",
   "name": "Nifty Financial Services",
-  "last": 1101.55,
+  "last": 1086.59,
   "hist": [
-    1177.9,
-    1165.66,
     1161.99,
     1159.11,
     1149.34,
@@ -248,26 +246,27 @@
     1104.35,
     1095.18,
     1115.73,
-    1101.55
+    1101.55,
+    1086.59
   ],
   "med": [
-    1106.38
+    1093.37
   ],
   "up": [
-    1125.18
+    1104.45
   ],
   "lo": [
-    1116.0
+    1095.45
   ],
-  "ret": 0.44,
+  "ret": 0.62,
   "cone_width_pct": 0.83,
-  "asof": "2026-11-26",
+  "asof": "2026-11-27",
   "trading": {
-    "entry": 1101.55,
-    "stop_loss": 1116.0,
-    "exit": 1106.38,
-    "risk": -14.45,
-    "reward": 4.83,
+    "entry": 1086.59,
+    "stop_loss": 1095.45,
+    "exit": 1093.37,
+    "risk": -8.86,
+    "reward": 6.78,
     "risk_reward": 0.0,
     "conviction": 25,
     "volume": {
@@ -277,12 +276,12 @@
       "confirmed": false
     },
     "trend": {
-      "ema_50": 1056.91,
-      "ema_200": 1082.47,
+      "ema_50": 1058.08,
+      "ema_200": 1081.14,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 61.1,
+      "rsi_14": 56.2,
       "label": "NEUTRAL"
     },
     "verdict": {
@@ -305,16 +304,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-11-26"
+    "Data as of 2026-11-27"
   ],
   "calibration": {
-    "bias_pct": 0.9268,
+    "bias_pct": 0.8278,
     "coverage": 0.1,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-11-26",
+        "target_date": "2026-11-27",
+        "predicted_med": 1106.38,
+        "actual_close": 1086.5916697184246,
+        "error_pct": -1.7886,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-11-25",
         "target_date": "2026-11-26",
@@ -485,20 +493,11 @@
         "error_pct": 0.6341,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-10-27",
-        "target_date": "2026-10-28",
-        "predicted_med": 961.77,
-        "actual_close": 963.6083221435547,
-        "error_pct": 0.1911,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.41,
-    "directional_accuracy_pct": 45.0,
+    "mae_pct": 1.49,
+    "directional_accuracy_pct": 40.0,
     "calibration_pct": 10.0
   }
 }
