@@ -1,9 +1,8 @@
 {
   "code": "TMPV",
   "name": "TMPV",
-  "last": 258.0,
+  "last": 269.85,
   "hist": [
-    360.81,
     358.77,
     353.91,
     353.52,
@@ -247,55 +246,57 @@
     259.0,
     262.1,
     262.0,
-    258.0
+    258.0,
+    260.85,
+    269.85
   ],
   "med": [
-    259.62
+    268.97
   ],
   "up": [
-    255.94
+    270.51
   ],
   "lo": [
-    251.7
+    267.73
   ],
-  "ret": 0.63,
-  "cone_width_pct": 1.64,
-  "asof": "2026-11-27",
+  "ret": -0.33,
+  "cone_width_pct": 1.03,
+  "asof": "2026-12-01",
   "trading": {
-    "entry": 258.0,
-    "stop_loss": 251.7,
-    "exit": 259.62,
-    "risk": 6.3,
-    "reward": 1.62,
-    "risk_reward": 0.26,
-    "conviction": 15,
+    "entry": 269.85,
+    "stop_loss": 267.73,
+    "exit": 268.97,
+    "risk": 2.12,
+    "reward": -0.88,
+    "risk_reward": -0.42,
+    "conviction": 40,
     "volume": {
-      "latest": 7572767,
-      "avg_20d": 11956444,
-      "ratio": 0.63,
-      "confirmed": false
+      "latest": 29142317,
+      "avg_20d": 12344450,
+      "ratio": 2.36,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 282.1,
-      "ema_200": 318.53,
+      "ema_50": 280.82,
+      "ema_200": 317.3,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 39.2,
+      "rsi_14": 48.6,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 15/100 (LOW)",
-        "Trend (BEARISH) conflicts with the forecast",
-        "R:R unfavorable (1:0.26)",
-        "Volume does not confirm the move"
+        "Conviction 40/100 (MEDIUM)",
+        "Trend (BEARISH) agrees with the forecast",
+        "R:R unfavorable (1:-0.42)",
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 96072.2305024,
+    "mcap_cr": 97490.2001664,
     "pe": "N/A",
     "roe": -1.879,
     "de": 0.77741,
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-11-27"
+    "Data as of 2026-12-01"
   ],
   "calibration": {
-    "bias_pct": -0.2164,
+    "bias_pct": -0.2232,
     "coverage": 0.2,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-11-27",
+        "target_date": "2026-11-30",
+        "predicted_med": 259.62,
+        "actual_close": 260.8500061035156,
+        "error_pct": 0.4738,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-11-26",
         "target_date": "2026-11-27",
@@ -485,19 +495,10 @@
         "error_pct": -0.3866,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-10-28",
-        "target_date": "2026-10-29",
-        "predicted_med": 264.39,
-        "actual_close": 266.0,
-        "error_pct": 0.6089,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 2.17,
+    "mae_pct": 2.16,
     "directional_accuracy_pct": 40.0,
     "calibration_pct": 20.0
   }

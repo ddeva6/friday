@@ -1,9 +1,8 @@
 {
   "code": "INFY",
   "name": "INFY",
-  "last": 1151.3,
+  "last": 1176.7,
   "hist": [
-    1496.59,
     1493.72,
     1510.66,
     1528.74,
@@ -247,55 +246,57 @@
     1103.4,
     1130.0,
     1183.0,
-    1151.3
+    1151.3,
+    1184.4,
+    1176.7
   ],
   "med": [
-    1145.17
+    1168.5
   ],
   "up": [
-    1159.33
+    1187.34
   ],
   "lo": [
-    1136.81
+    1175.56
   ],
-  "ret": -0.53,
-  "cone_width_pct": 1.96,
-  "asof": "2026-11-27",
+  "ret": -0.7,
+  "cone_width_pct": 1.0,
+  "asof": "2026-12-01",
   "trading": {
-    "entry": 1151.3,
-    "stop_loss": 1136.81,
-    "exit": 1145.17,
-    "risk": 14.49,
-    "reward": -6.13,
-    "risk_reward": -0.42,
+    "entry": 1176.7,
+    "stop_loss": 1175.56,
+    "exit": 1168.5,
+    "risk": 1.14,
+    "reward": -8.2,
+    "risk_reward": -7.19,
     "conviction": 40,
     "volume": {
-      "latest": 10015114,
-      "avg_20d": 11009910,
-      "ratio": 0.91,
+      "latest": 9562211,
+      "avg_20d": 11058745,
+      "ratio": 0.86,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 1106.01,
-      "ema_200": 1163.42,
+      "ema_50": 1111.73,
+      "ema_200": 1163.51,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 55.6,
+      "rsi_14": 59.0,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
         "Conviction 40/100 (MEDIUM)",
-        "R:R unfavorable (1:-0.42)",
+        "R:R unfavorable (1:-7.19)",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 479726.6132992,
-    "pe": 15.770972,
+    "mcap_cr": 467737.509888,
+    "pe": 15.376832,
     "roe": 29.951,
     "de": 0.08567,
     "sales_growth_yoy": 1.4000000000000001,
@@ -304,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-11-27"
+    "Data as of 2026-12-01"
   ],
   "calibration": {
-    "bias_pct": 0.0229,
+    "bias_pct": 0.1141,
     "coverage": 0.05,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-11-27",
+        "target_date": "2026-11-30",
+        "predicted_med": 1145.17,
+        "actual_close": 1184.4000244140625,
+        "error_pct": 3.4257,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-11-26",
         "target_date": "2026-11-27",
@@ -484,20 +494,11 @@
         "error_pct": 2.9924,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-10-28",
-        "target_date": "2026-10-29",
-        "predicted_med": 1128.44,
-        "actual_close": 1146.5,
-        "error_pct": 1.6004,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.83,
-    "directional_accuracy_pct": 60.0,
+    "mae_pct": 1.92,
+    "directional_accuracy_pct": 55.0,
     "calibration_pct": 5.0
   }
 }

@@ -1,9 +1,8 @@
 {
   "code": "ICICIBANK",
   "name": "ICICIBANK",
-  "last": 1593.4,
+  "last": 1646.0,
   "hist": [
-    1378.48,
     1361.52,
     1379.87,
     1375.11,
@@ -247,74 +246,84 @@
     1585.5,
     1640.0,
     1611.0,
-    1593.4
+    1593.4,
+    1685.1,
+    1646.0
   ],
   "med": [
-    1601.31
+    1646.06
   ],
   "up": [
-    1625.05
+    1687.62
   ],
   "lo": [
-    1613.73
+    1648.46
   ],
-  "ret": 0.5,
-  "cone_width_pct": 0.71,
-  "asof": "2026-11-27",
+  "ret": 0.0,
+  "cone_width_pct": 2.38,
+  "asof": "2026-12-01",
   "trading": {
-    "entry": 1593.4,
-    "stop_loss": 1613.73,
-    "exit": 1601.31,
-    "risk": -20.33,
-    "reward": 7.91,
+    "entry": 1646.0,
+    "stop_loss": 1648.46,
+    "exit": 1646.06,
+    "risk": -2.46,
+    "reward": 0.06,
     "risk_reward": 0.0,
-    "conviction": 35,
+    "conviction": 20,
     "volume": {
-      "latest": 8937833,
-      "avg_20d": 17693140,
-      "ratio": 0.51,
-      "confirmed": false
+      "latest": 20728739,
+      "avg_20d": 18134735,
+      "ratio": 1.14,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 1476.54,
-      "ema_200": 1395.24,
+      "ema_50": 1491.04,
+      "ema_200": 1399.14,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 61.3,
+      "rsi_14": 63.6,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 35/100 (LOW)",
-        "Trend (BULLISH) agrees with the forecast",
+        "Conviction 20/100 (LOW)",
         "R:R not available",
-        "Volume does not confirm the move"
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 1210833.9085312,
-    "pe": 20.693848,
+    "mcap_cr": 1182522.8808192,
+    "pe": 20.209995,
     "roe": 16.49,
     "de": "N/A",
     "sales_growth_yoy": 15.8,
-    "hi_52w": 1640.0,
+    "hi_52w": 1685.0999755859375,
     "lo_52w": 1195.8187255859375
   },
   "status": [
     "Data OK",
-    "Data as of 2026-11-27"
+    "Data as of 2026-12-01"
   ],
   "calibration": {
-    "bias_pct": 0.9269,
-    "coverage": 0.1,
+    "bias_pct": 1.1666,
+    "coverage": 0.05,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-11-27",
+        "target_date": "2026-11-30",
+        "predicted_med": 1601.31,
+        "actual_close": 1685.0999755859375,
+        "error_pct": 5.2326,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-11-26",
         "target_date": "2026-11-27",
@@ -485,20 +494,11 @@
         "error_pct": 0.6617,
         "in_cone": true,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-10-28",
-        "target_date": "2026-10-29",
-        "predicted_med": 1380.54,
-        "actual_close": 1386.5999755859375,
-        "error_pct": 0.439,
-        "in_cone": true,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.64,
+    "mae_pct": 1.88,
     "directional_accuracy_pct": 45.0,
-    "calibration_pct": 10.0
+    "calibration_pct": 5.0
   }
 }

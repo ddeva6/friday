@@ -1,9 +1,8 @@
 {
   "code": "NIFTYMETAL",
   "name": "Nifty Metal",
-  "last": 11878.0,
+  "last": 11915.35,
   "hist": [
-    10353.2,
     10315.85,
     10265.2,
     10271.45,
@@ -245,49 +244,51 @@
     11819.25,
     11578.5,
     11713.5,
-    11878.0
+    11878.0,
+    11990.35,
+    11915.35
   ],
   "med": [
-    11923.25
+    11964.8
   ],
   "up": [
-    11850.43
+    11947.9
   ],
   "lo": [
-    11714.21
+    11844.1
   ],
-  "ret": 0.38,
-  "cone_width_pct": 1.15,
-  "asof": "2026-11-27",
+  "ret": 0.42,
+  "cone_width_pct": 0.87,
+  "asof": "2026-12-01",
   "trading": {
-    "entry": 11878.0,
-    "stop_loss": 11714.21,
-    "exit": 11923.25,
-    "risk": 163.79,
-    "reward": 45.25,
-    "risk_reward": 0.28,
-    "conviction": 45,
+    "entry": 11915.35,
+    "stop_loss": 11844.1,
+    "exit": 11964.8,
+    "risk": 71.25,
+    "reward": 49.45,
+    "risk_reward": 0.69,
+    "conviction": 40,
     "volume": {
-      "latest": 1320300,
-      "avg_20d": 1231600,
-      "ratio": 1.07,
-      "confirmed": true
+      "latest": 1051000,
+      "avg_20d": 1296175,
+      "ratio": 0.81,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 12345.09,
-      "ema_200": 12308.02,
+      "ema_50": 12314.87,
+      "ema_200": 12297.73,
       "label": "WEAKENING"
     },
     "momentum": {
-      "rsi_14": 41.9,
+      "rsi_14": 43.3,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 45/100 (MEDIUM)",
-        "R:R unfavorable (1:0.28)",
-        "Volume confirms the move"
+        "Conviction 40/100 (MEDIUM)",
+        "R:R unfavorable (1:0.69)",
+        "Volume does not confirm the move"
       ]
     }
   },
@@ -302,16 +303,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-11-27"
+    "Data as of 2026-12-01"
   ],
   "calibration": {
-    "bias_pct": -0.0632,
-    "coverage": 0.25,
+    "bias_pct": -0.0347,
+    "coverage": 0.2,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-11-27",
+        "target_date": "2026-11-30",
+        "predicted_med": 11923.25,
+        "actual_close": 11990.349609375,
+        "error_pct": 0.5628,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-11-26",
         "target_date": "2026-11-27",
@@ -482,20 +492,11 @@
         "error_pct": -0.2017,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-10-28",
-        "target_date": "2026-10-29",
-        "predicted_med": 11849.41,
-        "actual_close": 11848.4501953125,
-        "error_pct": -0.0081,
-        "in_cone": true,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.2,
+    "mae_pct": 1.23,
     "directional_accuracy_pct": 55.0,
-    "calibration_pct": 25.0
+    "calibration_pct": 20.0
   }
 }
