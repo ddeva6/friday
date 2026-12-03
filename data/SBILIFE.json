@@ -1,9 +1,8 @@
 {
   "code": "SBILIFE",
   "name": "SBILIFE",
-  "last": 1885.0,
+  "last": 1842.4,
   "hist": [
-    1978.75,
     1970.06,
     2000.12,
     2020.89,
@@ -248,55 +247,56 @@
     1842.3,
     1856.0,
     1887.0,
-    1885.0
+    1885.0,
+    1842.4
   ],
   "med": [
-    1886.94
+    1849.39
   ],
   "up": [
-    1932.0
+    1875.71
   ],
   "lo": [
-    1917.7
+    1859.65
   ],
-  "ret": 0.1,
-  "cone_width_pct": 0.76,
-  "asof": "2026-12-01",
+  "ret": 0.38,
+  "cone_width_pct": 0.87,
+  "asof": "2026-12-02",
   "trading": {
-    "entry": 1885.0,
-    "stop_loss": 1917.7,
-    "exit": 1886.94,
-    "risk": -32.7,
-    "reward": 1.94,
+    "entry": 1842.4,
+    "stop_loss": 1859.65,
+    "exit": 1849.39,
+    "risk": -17.25,
+    "reward": 6.99,
     "risk_reward": 0.0,
-    "conviction": 30,
+    "conviction": 25,
     "volume": {
-      "latest": 1366857,
-      "avg_20d": 1119063,
-      "ratio": 1.22,
-      "confirmed": true
+      "latest": 1052561,
+      "avg_20d": 1125450,
+      "ratio": 0.94,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 1762.85,
-      "ema_200": 1815.26,
+      "ema_50": 1765.97,
+      "ema_200": 1814.79,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 68.5,
+      "rsi_14": 59.2,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 30/100 (LOW)",
+        "Conviction 25/100 (LOW)",
         "R:R not available",
-        "Volume confirms the move"
+        "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 184504.8377344,
-    "pe": 69.4898,
+    "mcap_cr": 184755.6964352,
+    "pe": 69.58428,
     "roe": 13.675999999999998,
     "de": "N/A",
     "sales_growth_yoy": 5.8999999999999995,
@@ -305,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-01"
+    "Data as of 2026-12-02"
   ],
   "calibration": {
-    "bias_pct": 0.8777,
+    "bias_pct": 0.7296,
     "coverage": 0.2,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-01",
+        "target_date": "2026-12-02",
+        "predicted_med": 1886.94,
+        "actual_close": 1842.4000244140625,
+        "error_pct": -2.3604,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-11-27",
         "target_date": "2026-11-30",
@@ -485,19 +494,10 @@
         "error_pct": 0.3038,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-10-29",
-        "target_date": "2026-10-30",
-        "predicted_med": 1648.68,
-        "actual_close": 1658.5999755859375,
-        "error_pct": 0.6017,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.4,
+    "mae_pct": 1.49,
     "directional_accuracy_pct": 50.0,
     "calibration_pct": 20.0
   }

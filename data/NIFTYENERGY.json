@@ -1,9 +1,8 @@
 {
   "code": "NIFTYENERGY",
   "name": "Nifty Energy",
-  "last": 37456.55,
+  "last": 37134.65,
   "hist": [
-    35459.4,
     35105.0,
     34986.1,
     34971.8,
@@ -246,49 +245,50 @@
     36880.3,
     36935.0,
     37515.05,
-    37456.55
+    37456.55,
+    37134.65
   ],
   "med": [
-    37492.4
+    37255.91
   ],
   "up": [
-    37794.82
+    37442.43
   ],
   "lo": [
-    37634.84
+    37286.73
   ],
-  "ret": 0.1,
-  "cone_width_pct": 0.43,
-  "asof": "2026-12-01",
+  "ret": 0.33,
+  "cone_width_pct": 0.42,
+  "asof": "2026-12-02",
   "trading": {
-    "entry": 37456.55,
-    "stop_loss": 37634.84,
-    "exit": 37492.4,
-    "risk": -178.29,
-    "reward": 35.85,
+    "entry": 37134.65,
+    "stop_loss": 37286.73,
+    "exit": 37255.91,
+    "risk": -152.08,
+    "reward": 121.26,
     "risk_reward": 0.0,
-    "conviction": 55,
+    "conviction": 50,
     "volume": {
-      "latest": 3850300,
-      "avg_20d": 3427755,
-      "ratio": 1.12,
-      "confirmed": true
+      "latest": 2409400,
+      "avg_20d": 3310635,
+      "ratio": 0.73,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 36925.77,
-      "ema_200": 37371.51,
+      "ema_50": 36933.95,
+      "ema_200": 37338.26,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 58.5,
+      "rsi_14": 53.6,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 55/100 (MEDIUM)",
+        "Conviction 50/100 (MEDIUM)",
         "R:R not available",
-        "Volume confirms the move"
+        "Volume does not confirm the move"
       ]
     }
   },
@@ -303,16 +303,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-01"
+    "Data as of 2026-12-02"
   ],
   "calibration": {
-    "bias_pct": 0.3604,
+    "bias_pct": 0.3531,
     "coverage": 0.25,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-01",
+        "target_date": "2026-12-02",
+        "predicted_med": 37492.4,
+        "actual_close": 37134.6484375,
+        "error_pct": -0.9542,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-11-27",
         "target_date": "2026-11-30",
@@ -483,20 +492,11 @@
         "error_pct": 4.041,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-10-29",
-        "target_date": "2026-10-30",
-        "predicted_med": 35242.66,
-        "actual_close": 34957.8984375,
-        "error_pct": -0.808,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 0.8,
-    "directional_accuracy_pct": 75.0,
+    "mae_pct": 0.81,
+    "directional_accuracy_pct": 70.0,
     "calibration_pct": 25.0
   }
 }

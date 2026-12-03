@@ -1,9 +1,8 @@
 {
   "code": "APOLLOHOSP",
   "name": "APOLLOHOSP",
-  "last": 9110.0,
+  "last": 9108.0,
   "hist": [
-    7223.99,
     7166.13,
     7183.09,
     7171.62,
@@ -248,56 +247,57 @@
     9222.5,
     9128.0,
     9094.0,
-    9110.0
+    9110.0,
+    9108.0
   ],
   "med": [
-    9122.98
+    9104.18
   ],
   "up": [
-    9289.9
+    9251.1
   ],
   "lo": [
-    9217.08
+    9181.34
   ],
-  "ret": 0.14,
-  "cone_width_pct": 0.8,
-  "asof": "2026-12-01",
+  "ret": -0.04,
+  "cone_width_pct": 0.77,
+  "asof": "2026-12-02",
   "trading": {
-    "entry": 9110.0,
-    "stop_loss": 9217.08,
-    "exit": 9122.98,
-    "risk": -107.08,
-    "reward": 12.98,
+    "entry": 9108.0,
+    "stop_loss": 9181.34,
+    "exit": 9104.18,
+    "risk": -73.34,
+    "reward": -3.82,
     "risk_reward": 0.0,
-    "conviction": 35,
+    "conviction": 15,
     "volume": {
-      "latest": 387701,
-      "avg_20d": 574628,
-      "ratio": 0.67,
+      "latest": 464191,
+      "avg_20d": 575405,
+      "ratio": 0.81,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 8601.4,
-      "ema_200": 8267.92,
+      "ema_50": 8621.27,
+      "ema_200": 8271.34,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 63.9,
+      "rsi_14": 63.8,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 35/100 (LOW)",
-        "Trend (BULLISH) agrees with the forecast",
+        "Conviction 15/100 (LOW)",
+        "Trend (BULLISH) conflicts with the forecast",
         "R:R not available",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 130125.1096576,
-    "pe": 58.591217,
+    "mcap_cr": 134927.5222016,
+    "pe": 59.911892,
     "roe": 22.528000000000002,
     "de": 0.73041,
     "sales_growth_yoy": 20.8,
@@ -306,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-01"
+    "Data as of 2026-12-02"
   ],
   "calibration": {
-    "bias_pct": 0.6597,
+    "bias_pct": 0.4527,
     "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-01",
+        "target_date": "2026-12-02",
+        "predicted_med": 9122.98,
+        "actual_close": 9108.0,
+        "error_pct": -0.1642,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-11-27",
         "target_date": "2026-11-30",
@@ -486,19 +495,10 @@
         "error_pct": 1.4642,
         "in_cone": true,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-10-29",
-        "target_date": "2026-10-30",
-        "predicted_med": 8125.01,
-        "actual_close": 8448.0,
-        "error_pct": 3.9753,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.43,
+    "mae_pct": 1.24,
     "directional_accuracy_pct": 45.0,
     "calibration_pct": 15.0
   }

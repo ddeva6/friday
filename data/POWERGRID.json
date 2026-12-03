@@ -1,9 +1,8 @@
 {
   "code": "POWERGRID",
   "name": "POWERGRID",
-  "last": 271.55,
+  "last": 266.0,
   "hist": [
-    260.23,
     261.2,
     261.84,
     262.52,
@@ -248,73 +247,83 @@
     266.95,
     268.2,
     279.75,
-    271.55
+    271.55,
+    266.0
   ],
   "med": [
-    271.51
+    266.43
   ],
   "up": [
-    275.43
+    268.15
   ],
   "lo": [
-    273.85
+    266.53
   ],
-  "ret": -0.01,
-  "cone_width_pct": 0.58,
-  "asof": "2026-12-01",
+  "ret": 0.16,
+  "cone_width_pct": 0.61,
+  "asof": "2026-12-02",
   "trading": {
-    "entry": 271.55,
-    "stop_loss": 273.85,
-    "exit": 271.51,
-    "risk": -2.3,
-    "reward": -0.04,
+    "entry": 266.0,
+    "stop_loss": 266.53,
+    "exit": 266.43,
+    "risk": -0.53,
+    "reward": 0.43,
     "risk_reward": 0.0,
-    "conviction": 45,
+    "conviction": 50,
     "volume": {
-      "latest": 25603961,
-      "avg_20d": 11814688,
-      "ratio": 2.17,
-      "confirmed": true
+      "latest": 10748231,
+      "avg_20d": 12410662,
+      "ratio": 0.87,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 261.25,
-      "ema_200": 268.96,
+      "ema_50": 261.44,
+      "ema_200": 269.01,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 59.0,
+      "rsi_14": 53.1,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 45/100 (MEDIUM)",
+        "Conviction 50/100 (MEDIUM)",
         "R:R not available",
-        "Volume confirms the move"
+        "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 248047.1277568,
-    "pe": 15.771733,
+    "mcap_cr": 246466.0062208,
+    "pe": 16.002417,
     "roe": 15.748999999999999,
     "de": 1.4580199999999999,
     "sales_growth_yoy": 3.0,
-    "hi_52w": 315.74200439453125,
+    "hi_52w": 315.7420349121094,
     "lo_52w": 241.83953857421875
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-01"
+    "Data as of 2026-12-02"
   ],
   "calibration": {
-    "bias_pct": 0.4877,
+    "bias_pct": 0.246,
     "coverage": 0.1,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-01",
+        "target_date": "2026-12-02",
+        "predicted_med": 271.51,
+        "actual_close": 266.0,
+        "error_pct": -2.0294,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-11-27",
         "target_date": "2026-11-30",
@@ -485,20 +494,11 @@
         "error_pct": 1.9072,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-10-29",
-        "target_date": "2026-10-30",
-        "predicted_med": 257.77,
-        "actual_close": 265.0,
-        "error_pct": 2.8048,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.45,
-    "directional_accuracy_pct": 65.0,
+    "mae_pct": 1.41,
+    "directional_accuracy_pct": 70.0,
     "calibration_pct": 10.0
   }
 }

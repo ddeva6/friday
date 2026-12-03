@@ -1,9 +1,8 @@
 {
   "code": "EICHERMOT",
   "name": "EICHERMOT",
-  "last": 8070.0,
+  "last": 8100.0,
   "hist": [
-    7038.79,
     7008.11,
     7026.42,
     7133.3,
@@ -248,41 +247,42 @@
     8180.0,
     8003.5,
     8070.0,
-    8070.0
+    8070.0,
+    8100.0
   ],
   "med": [
-    8082.2
+    8113.91
   ],
   "up": [
-    8196.54
+    8246.85
   ],
   "lo": [
-    8139.6
+    8180.79
   ],
-  "ret": 0.15,
-  "cone_width_pct": 0.71,
-  "asof": "2026-12-01",
+  "ret": 0.17,
+  "cone_width_pct": 0.82,
+  "asof": "2026-12-02",
   "trading": {
-    "entry": 8070.0,
-    "stop_loss": 8139.6,
-    "exit": 8082.2,
-    "risk": -69.6,
-    "reward": 12.2,
+    "entry": 8100.0,
+    "stop_loss": 8180.79,
+    "exit": 8113.91,
+    "risk": -80.79,
+    "reward": 13.91,
     "risk_reward": 0.0,
     "conviction": 55,
     "volume": {
-      "latest": 909538,
-      "avg_20d": 684165,
-      "ratio": 1.33,
+      "latest": 723174,
+      "avg_20d": 710244,
+      "ratio": 1.02,
       "confirmed": true
     },
     "trend": {
-      "ema_50": 7627.45,
-      "ema_200": 7431.36,
+      "ema_50": 7645.98,
+      "ema_200": 7435.39,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 61.5,
+      "rsi_14": 62.3,
       "label": "NEUTRAL"
     },
     "verdict": {
@@ -296,8 +296,8 @@
     }
   },
   "fundamentals": {
-    "mcap_cr": 221381.4730752,
-    "pe": 37.08209,
+    "mcap_cr": 224360.3202048,
+    "pe": 37.581055,
     "roe": 24.887999999999998,
     "de": 0.01984,
     "sales_growth_yoy": 20.3,
@@ -306,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-01"
+    "Data as of 2026-12-02"
   ],
   "calibration": {
-    "bias_pct": 0.7444,
-    "coverage": 0.25,
+    "bias_pct": 0.7575,
+    "coverage": 0.2,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-01",
+        "target_date": "2026-12-02",
+        "predicted_med": 8082.2,
+        "actual_close": 8100.0,
+        "error_pct": 0.2202,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-11-27",
         "target_date": "2026-11-30",
@@ -486,20 +495,11 @@
         "error_pct": -0.0258,
         "in_cone": true,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-10-29",
-        "target_date": "2026-10-30",
-        "predicted_med": 7223.05,
-        "actual_close": 7220.0,
-        "error_pct": -0.0422,
-        "in_cone": true,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.4,
+    "mae_pct": 1.41,
     "directional_accuracy_pct": 65.0,
-    "calibration_pct": 25.0
+    "calibration_pct": 20.0
   }
 }
