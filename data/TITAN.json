@@ -1,9 +1,8 @@
 {
   "code": "TITAN",
   "name": "TITAN",
-  "last": 4600.7,
+  "last": 4612.4,
   "hist": [
-    3805.31,
     3787.97,
     3800.83,
     3754.68,
@@ -248,55 +247,56 @@
     4675.3,
     4715.0,
     4710.0,
-    4600.7
+    4600.7,
+    4612.4
   ],
   "med": [
-    4636.0
+    4636.11
   ],
   "up": [
-    4639.54
+    4632.17
   ],
   "lo": [
-    4585.04
+    4597.67
   ],
-  "ret": 0.77,
-  "cone_width_pct": 1.18,
-  "asof": "2026-12-02",
+  "ret": 0.51,
+  "cone_width_pct": 0.75,
+  "asof": "2026-12-03",
   "trading": {
-    "entry": 4600.7,
-    "stop_loss": 4585.04,
-    "exit": 4636.0,
-    "risk": 15.66,
-    "reward": 35.3,
-    "risk_reward": 2.25,
-    "conviction": 55,
+    "entry": 4612.4,
+    "stop_loss": 4597.67,
+    "exit": 4636.11,
+    "risk": 14.73,
+    "reward": 23.71,
+    "risk_reward": 1.61,
+    "conviction": 45,
     "volume": {
-      "latest": 1328423,
-      "avg_20d": 1213668,
-      "ratio": 1.09,
+      "latest": 1333961,
+      "avg_20d": 1249929,
+      "ratio": 1.07,
       "confirmed": true
     },
     "trend": {
-      "ema_50": 4685.97,
-      "ema_200": 4515.32,
+      "ema_50": 4683.08,
+      "ema_200": 4514.81,
       "label": "WEAKENING"
     },
     "momentum": {
-      "rsi_14": 44.7,
+      "rsi_14": 45.5,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "NEUTRAL",
       "reasons": [
-        "Conviction 55/100 (MEDIUM)",
-        "R:R favorable (1:2.25)",
+        "Conviction 45/100 (MEDIUM)",
+        "R:R favorable (1:1.61)",
         "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 409263.931392,
-    "pe": 58.21532,
+    "mcap_cr": 405945.3980672,
+    "pe": 57.74328,
     "roe": 45.271,
     "de": 2.18562,
     "sales_growth_yoy": 10.100000000000001,
@@ -305,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-02"
+    "Data as of 2026-12-03"
   ],
   "calibration": {
-    "bias_pct": 0.1692,
-    "coverage": 0.1,
+    "bias_pct": 0.0735,
+    "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-02",
+        "target_date": "2026-12-03",
+        "predicted_med": 4636.0,
+        "actual_close": 4612.39990234375,
+        "error_pct": -0.5091,
+        "in_cone": true,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-01",
         "target_date": "2026-12-02",
@@ -485,20 +494,11 @@
         "error_pct": 2.4117,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-10-30",
-        "target_date": "2026-11-02",
-        "predicted_med": 4414.3,
-        "actual_close": 4476.2998046875,
-        "error_pct": 1.4045,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.72,
-    "directional_accuracy_pct": 40.0,
-    "calibration_pct": 10.0
+    "mae_pct": 1.67,
+    "directional_accuracy_pct": 45.0,
+    "calibration_pct": 15.0
   }
 }
