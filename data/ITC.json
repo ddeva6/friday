@@ -1,7 +1,7 @@
 {
   "code": "ITC",
   "name": "ITC",
-  "last": 302.15,
+  "last": 304.5,
   "hist": [
     383.59,
     382.4,
@@ -247,41 +247,42 @@
     308.25,
     303.5,
     299.0,
-    302.15
+    302.15,
+    304.5
   ],
   "med": [
-    302.39
+    304.47
   ],
   "up": [
-    306.15
+    308.39
   ],
   "lo": [
-    302.81
+    305.71
   ],
-  "ret": 0.08,
-  "cone_width_pct": 1.11,
-  "asof": "2026-12-04",
+  "ret": -0.01,
+  "cone_width_pct": 0.88,
+  "asof": "2026-12-07",
   "trading": {
-    "entry": 302.15,
-    "stop_loss": 302.81,
-    "exit": 302.39,
-    "risk": -0.66,
-    "reward": 0.24,
+    "entry": 304.5,
+    "stop_loss": 305.71,
+    "exit": 304.47,
+    "risk": -1.21,
+    "reward": -0.03,
     "risk_reward": 0.0,
     "conviction": 25,
     "volume": {
-      "latest": 16022351,
-      "avg_20d": 22745577,
-      "ratio": 0.7,
+      "latest": 6385534,
+      "avg_20d": 21424052,
+      "ratio": 0.3,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 284.06,
-      "ema_200": 292.82,
+      "ema_50": 284.86,
+      "ema_200": 292.93,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 60.9,
+      "rsi_14": 62.7,
       "label": "NEUTRAL"
     },
     "verdict": {
@@ -294,8 +295,8 @@
     }
   },
   "fundamentals": {
-    "mcap_cr": 381620.6630912,
-    "pe": 20.205708,
+    "mcap_cr": 378236.8034816,
+    "pe": 20.026543,
     "roe": 26.790002,
     "de": 0.00683,
     "sales_growth_yoy": 3.9,
@@ -304,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-04"
+    "Data as of 2026-12-07"
   ],
   "calibration": {
-    "bias_pct": 0.6906,
-    "coverage": 0.1,
+    "bias_pct": 0.5793,
+    "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-04",
+        "target_date": "2026-12-07",
+        "predicted_med": 302.39,
+        "actual_close": 304.5,
+        "error_pct": 0.6978,
+        "in_cone": true,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-03",
         "target_date": "2026-12-04",
@@ -484,20 +494,11 @@
         "error_pct": 0.23,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-03",
-        "target_date": "2026-11-04",
-        "predicted_med": 272.05,
-        "actual_close": 280.0,
-        "error_pct": 2.9223,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.33,
-    "directional_accuracy_pct": 45.0,
-    "calibration_pct": 10.0
+    "mae_pct": 1.22,
+    "directional_accuracy_pct": 50.0,
+    "calibration_pct": 15.0
   }
 }

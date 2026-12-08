@@ -1,7 +1,7 @@
 {
   "code": "BAJAJ-AUTO",
   "name": "BAJAJ-AUTO",
-  "last": 10027.0,
+  "last": 10150.0,
   "hist": [
     8900.74,
     8836.64,
@@ -247,55 +247,56 @@
     10234.0,
     10293.0,
     10170.0,
-    10027.0
+    10027.0,
+    10150.0
   ],
   "med": [
-    10096.96
+    10168.38
   ],
   "up": [
-    9973.7
+    10086.68
   ],
   "lo": [
-    9871.66
+    9950.6
   ],
-  "ret": 0.7,
-  "cone_width_pct": 1.02,
-  "asof": "2026-12-04",
+  "ret": 0.18,
+  "cone_width_pct": 1.34,
+  "asof": "2026-12-07",
   "trading": {
-    "entry": 10027.0,
-    "stop_loss": 9871.66,
-    "exit": 10096.96,
-    "risk": 155.34,
-    "reward": 69.96,
-    "risk_reward": 0.45,
-    "conviction": 25,
+    "entry": 10150.0,
+    "stop_loss": 9950.6,
+    "exit": 10168.38,
+    "risk": 199.4,
+    "reward": 18.38,
+    "risk_reward": 0.09,
+    "conviction": 30,
     "volume": {
-      "latest": 272713,
-      "avg_20d": 422562,
-      "ratio": 0.65,
-      "confirmed": false
+      "latest": 562572,
+      "avg_20d": 420719,
+      "ratio": 1.34,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 10640.01,
-      "ema_200": 10396.41,
+      "ema_50": 10620.79,
+      "ema_200": 10393.95,
       "label": "WEAKENING"
     },
     "momentum": {
-      "rsi_14": 35.7,
+      "rsi_14": 39.8,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 25/100 (LOW)",
-        "R:R unfavorable (1:0.45)",
-        "Volume does not confirm the move"
+        "Conviction 30/100 (LOW)",
+        "R:R unfavorable (1:0.09)",
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 278696.4013056,
-    "pe": 21.651024,
+    "mcap_cr": 281673.9377152,
+    "pe": 21.864334,
     "roe": 35.56,
     "de": 0.69647,
     "sales_growth_yoy": 57.4,
@@ -304,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-04"
+    "Data as of 2026-12-07"
   ],
   "calibration": {
-    "bias_pct": -0.3471,
-    "coverage": 0.1,
+    "bias_pct": -0.3792,
+    "coverage": 0.05,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-04",
+        "target_date": "2026-12-07",
+        "predicted_med": 10096.96,
+        "actual_close": 10150.0,
+        "error_pct": 0.5253,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-03",
         "target_date": "2026-12-04",
@@ -484,20 +494,11 @@
         "error_pct": 1.4914,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-03",
-        "target_date": "2026-11-04",
-        "predicted_med": 10485.4,
-        "actual_close": 10608.0,
-        "error_pct": 1.1692,
-        "in_cone": true,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.26,
-    "directional_accuracy_pct": 35.0,
-    "calibration_pct": 10.0
+    "mae_pct": 1.23,
+    "directional_accuracy_pct": 40.0,
+    "calibration_pct": 5.0
   }
 }

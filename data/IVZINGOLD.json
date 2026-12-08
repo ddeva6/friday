@@ -1,7 +1,7 @@
 {
   "code": "IVZINGOLD",
   "name": "IVZINGOLD",
-  "last": 107.65,
+  "last": 111.95,
   "hist": [
     11220.0,
     11147.7,
@@ -247,49 +247,50 @@
     107.75,
     107.95,
     109.2,
-    107.65
+    107.65,
+    111.95
   ],
   "med": [
-    107.43
+    110.92
   ],
   "up": [
-    107.05
+    113.44
   ],
   "lo": [
-    105.13
+    110.14
   ],
-  "ret": -0.2,
-  "cone_width_pct": 1.78,
-  "asof": "2026-12-04",
+  "ret": -0.92,
+  "cone_width_pct": 2.95,
+  "asof": "2026-12-07",
   "trading": {
-    "entry": 107.65,
-    "stop_loss": 105.13,
-    "exit": 107.43,
-    "risk": 2.52,
-    "reward": -0.22,
-    "risk_reward": -0.09,
-    "conviction": 50,
+    "entry": 111.95,
+    "stop_loss": 110.14,
+    "exit": 110.92,
+    "risk": 1.81,
+    "reward": -1.03,
+    "risk_reward": -0.57,
+    "conviction": 35,
     "volume": {
-      "latest": 86659,
-      "avg_20d": 124326,
-      "ratio": 0.7,
+      "latest": 60203,
+      "avg_20d": 124774,
+      "ratio": 0.48,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 148.06,
-      "ema_200": 2780.84,
+      "ema_50": 146.65,
+      "ema_200": 2754.29,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 35.9,
+      "rsi_14": 45.9,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 50/100 (MEDIUM)",
+        "Conviction 35/100 (LOW)",
         "Trend (BEARISH) agrees with the forecast",
-        "R:R unfavorable (1:-0.09)",
+        "R:R unfavorable (1:-0.57)",
         "Volume does not confirm the move"
       ]
     }
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-04"
+    "Data as of 2026-12-07"
   ],
   "calibration": {
-    "bias_pct": -0.5699,
+    "bias_pct": -0.5286,
     "coverage": 0.2,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-04",
+        "target_date": "2026-12-07",
+        "predicted_med": 107.43,
+        "actual_close": 111.94999694824219,
+        "error_pct": 4.2074,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-03",
         "target_date": "2026-12-04",
@@ -485,20 +495,11 @@
         "error_pct": 1.8843,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-03",
-        "target_date": "2026-11-04",
-        "predicted_med": 119.17,
-        "actual_close": 123.19999694824219,
-        "error_pct": 3.3817,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.86,
-    "directional_accuracy_pct": 55.0,
+    "mae_pct": 1.9,
+    "directional_accuracy_pct": 50.0,
     "calibration_pct": 20.0
   }
 }

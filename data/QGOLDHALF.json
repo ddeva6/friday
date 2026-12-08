@@ -1,7 +1,7 @@
 {
   "code": "QGOLDHALF",
   "name": "QGOLDHALF",
-  "last": 102.7,
+  "last": 106.15,
   "hist": [
     106.8,
     106.3,
@@ -247,41 +247,42 @@
     102.68,
     102.77,
     104.0,
-    102.7
+    102.7,
+    106.15
   ],
   "med": [
-    102.68
+    105.62
   ],
   "up": [
-    101.34
+    107.0
   ],
   "lo": [
-    100.1
+    104.26
   ],
-  "ret": -0.02,
-  "cone_width_pct": 1.21,
-  "asof": "2026-12-04",
+  "ret": -0.5,
+  "cone_width_pct": 2.58,
+  "asof": "2026-12-07",
   "trading": {
-    "entry": 102.7,
-    "stop_loss": 100.1,
-    "exit": 102.68,
-    "risk": 2.6,
-    "reward": -0.02,
-    "risk_reward": -0.01,
+    "entry": 106.15,
+    "stop_loss": 104.26,
+    "exit": 105.62,
+    "risk": 1.89,
+    "reward": -0.53,
+    "risk_reward": -0.28,
     "conviction": 35,
     "volume": {
-      "latest": 71575,
-      "avg_20d": 188223,
-      "ratio": 0.38,
+      "latest": 120009,
+      "avg_20d": 184079,
+      "ratio": 0.65,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 112.8,
-      "ema_200": 118.43,
+      "ema_50": 112.54,
+      "ema_200": 118.31,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 35.1,
+      "rsi_14": 44.8,
       "label": "NEUTRAL"
     },
     "verdict": {
@@ -289,7 +290,7 @@
       "reasons": [
         "Conviction 35/100 (LOW)",
         "Trend (BEARISH) agrees with the forecast",
-        "R:R unfavorable (1:-0.01)",
+        "R:R unfavorable (1:-0.28)",
         "Volume does not confirm the move"
       ]
     }
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-04"
+    "Data as of 2026-12-07"
   ],
   "calibration": {
-    "bias_pct": -0.7181,
+    "bias_pct": -0.6924,
     "coverage": 0.2,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-04",
+        "target_date": "2026-12-07",
+        "predicted_med": 102.68,
+        "actual_close": 106.1500015258789,
+        "error_pct": 3.3794,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-03",
         "target_date": "2026-12-04",
@@ -485,20 +495,11 @@
         "error_pct": 1.6923,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-03",
-        "target_date": "2026-11-04",
-        "predicted_med": 113.38,
-        "actual_close": 116.62999725341797,
-        "error_pct": 2.8665,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.75,
-    "directional_accuracy_pct": 50.0,
+    "mae_pct": 1.78,
+    "directional_accuracy_pct": 45.0,
     "calibration_pct": 20.0
   }
 }
