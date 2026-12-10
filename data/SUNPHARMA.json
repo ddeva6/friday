@@ -1,10 +1,8 @@
 {
   "code": "SUNPHARMA",
   "name": "SUNPHARMA",
-  "last": 1915.0,
+  "last": 1920.0,
   "hist": [
-    1779.94,
-    1759.93,
     1769.34,
     1790.84,
     1777.27,
@@ -248,56 +246,57 @@
     1895.5,
     1900.5,
     1872.4,
-    1915.0
+    1915.0,
+    1920.0
   ],
   "med": [
-    1917.04
+    1922.07
   ],
   "up": [
-    1936.2
+    1941.63
   ],
   "lo": [
-    1905.0
+    1931.09
   ],
   "ret": 0.11,
-  "cone_width_pct": 1.63,
-  "asof": "2026-12-07",
+  "cone_width_pct": 0.55,
+  "asof": "2026-12-08",
   "trading": {
-    "entry": 1915.0,
-    "stop_loss": 1905.0,
-    "exit": 1917.04,
-    "risk": 10.0,
-    "reward": 2.04,
-    "risk_reward": 0.2,
-    "conviction": 50,
+    "entry": 1920.0,
+    "stop_loss": 1931.09,
+    "exit": 1922.07,
+    "risk": -11.09,
+    "reward": 2.07,
+    "risk_reward": 0.0,
+    "conviction": 60,
     "volume": {
-      "latest": 1774682,
-      "avg_20d": 2238009,
-      "ratio": 0.79,
+      "latest": 1704819,
+      "avg_20d": 2130551,
+      "ratio": 0.8,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 1857.92,
-      "ema_200": 1834.17,
+      "ema_50": 1860.35,
+      "ema_200": 1834.13,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 57.0,
+      "rsi_14": 57.7,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 50/100 (MEDIUM)",
+        "Conviction 60/100 (MEDIUM)",
         "Trend (BULLISH) agrees with the forecast",
-        "R:R unfavorable (1:0.20)",
+        "R:R not available",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 460672.3096576,
-    "pe": 42.01313,
+    "mcap_cr": 464775.1778304,
+    "pe": 42.2763,
     "roe": 13.104,
     "de": 0.03619,
     "sales_growth_yoy": 11.899999999999999,
@@ -306,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-07"
+    "Data as of 2026-12-08"
   ],
   "calibration": {
-    "bias_pct": 0.5618,
-    "coverage": 0.0,
+    "bias_pct": 0.4113,
+    "coverage": 0.05,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-07",
+        "target_date": "2026-12-08",
+        "predicted_med": 1917.04,
+        "actual_close": 1920.0,
+        "error_pct": 0.1544,
+        "in_cone": true,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-04",
         "target_date": "2026-12-07",
@@ -486,20 +494,11 @@
         "error_pct": 2.1619,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-04",
-        "target_date": "2026-11-05",
-        "predicted_med": 1772.89,
-        "actual_close": 1829.0,
-        "error_pct": 3.1649,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.26,
-    "directional_accuracy_pct": 65.0,
-    "calibration_pct": 0.0
+    "mae_pct": 1.11,
+    "directional_accuracy_pct": 70.0,
+    "calibration_pct": 5.0
   }
 }

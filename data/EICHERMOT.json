@@ -1,10 +1,8 @@
 {
   "code": "EICHERMOT",
   "name": "EICHERMOT",
-  "last": 8110.0,
+  "last": 8246.0,
   "hist": [
-    7067.98,
-    7049.18,
     7153.59,
     7180.8,
     7154.08,
@@ -248,56 +246,57 @@
     8100.0,
     8172.0,
     8100.0,
-    8110.0
+    8110.0,
+    8246.0
   ],
   "med": [
-    8124.46
+    8226.31
   ],
   "up": [
-    8224.86
+    8371.37
   ],
   "lo": [
-    8164.54
+    8301.71
   ],
-  "ret": 0.18,
-  "cone_width_pct": 0.74,
-  "asof": "2026-12-07",
+  "ret": -0.24,
+  "cone_width_pct": 0.84,
+  "asof": "2026-12-08",
   "trading": {
-    "entry": 8110.0,
-    "stop_loss": 8164.54,
-    "exit": 8124.46,
-    "risk": -54.54,
-    "reward": 14.46,
+    "entry": 8246.0,
+    "stop_loss": 8301.71,
+    "exit": 8226.31,
+    "risk": -55.71,
+    "reward": -19.69,
     "risk_reward": 0.0,
-    "conviction": 50,
+    "conviction": 40,
     "volume": {
-      "latest": 396899,
-      "avg_20d": 718481,
-      "ratio": 0.55,
+      "latest": 426902,
+      "avg_20d": 689637,
+      "ratio": 0.62,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 7700.33,
-      "ema_200": 7460.83,
+      "ema_50": 7721.73,
+      "ema_200": 7476.04,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 61.1,
+      "rsi_14": 65.2,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 50/100 (MEDIUM)",
-        "Trend (BULLISH) agrees with the forecast",
+        "Conviction 40/100 (MEDIUM)",
+        "Trend (BULLISH) conflicts with the forecast",
         "R:R not available",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 226391.9624192,
-    "pe": 37.92136,
+    "mcap_cr": 225925.2412416,
+    "pe": 37.218452,
     "roe": 24.887999999999998,
     "de": 0.01984,
     "sales_growth_yoy": 20.3,
@@ -306,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-07"
+    "Data as of 2026-12-08"
   ],
   "calibration": {
-    "bias_pct": 0.5801,
+    "bias_pct": 0.4513,
     "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-07",
+        "target_date": "2026-12-08",
+        "predicted_med": 8124.46,
+        "actual_close": 8246.0,
+        "error_pct": 1.496,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-04",
         "target_date": "2026-12-07",
@@ -486,20 +494,11 @@
         "error_pct": 0.0271,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-04",
-        "target_date": "2026-11-05",
-        "predicted_med": 7411.15,
-        "actual_close": 7713.0,
-        "error_pct": 4.0729,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.33,
-    "directional_accuracy_pct": 65.0,
+    "mae_pct": 1.2,
+    "directional_accuracy_pct": 70.0,
     "calibration_pct": 15.0
   }
 }
