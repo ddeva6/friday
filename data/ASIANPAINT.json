@@ -1,14 +1,13 @@
 {
   "code": "ASIANPAINT",
   "name": "ASIANPAINT",
-  "last": 2599.6,
+  "last": 2572.7,
   "hist": [
-    2773.82,
     2748.99,
     2734.55,
     2749.79,
     2760.37,
-    2755.22,
+    2755.23,
     2729.51,
     2769.27,
     2776.89,
@@ -58,7 +57,7 @@
     2386.7,
     2389.97,
     2368.7,
-    2350.21,
+    2350.2,
     2281.86,
     2260.2,
     2262.77,
@@ -247,55 +246,57 @@
     2586.8,
     2576.3,
     2553.0,
-    2599.6
+    2599.6,
+    2575.8,
+    2572.7
   ],
   "med": [
-    2591.49
+    2569.5
   ],
   "up": [
-    2623.55
+    2599.34
   ],
   "lo": [
-    2591.45
+    2572.58
   ],
-  "ret": -0.31,
-  "cone_width_pct": 1.23,
-  "asof": "2026-12-08",
+  "ret": -0.12,
+  "cone_width_pct": 1.04,
+  "asof": "2026-12-10",
   "trading": {
-    "entry": 2599.6,
-    "stop_loss": 2591.45,
-    "exit": 2591.49,
-    "risk": 8.15,
-    "reward": -8.11,
-    "risk_reward": -1.0,
-    "conviction": 30,
+    "entry": 2572.7,
+    "stop_loss": 2572.58,
+    "exit": 2569.5,
+    "risk": 0.12,
+    "reward": -3.2,
+    "risk_reward": -26.67,
+    "conviction": 25,
     "volume": {
-      "latest": 1205606,
-      "avg_20d": 944923,
-      "ratio": 1.28,
-      "confirmed": true
+      "latest": 299941,
+      "avg_20d": 936540,
+      "ratio": 0.32,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 2507.52,
-      "ema_200": 2543.28,
+      "ema_50": 2512.65,
+      "ema_200": 2541.77,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 59.1,
+      "rsi_14": 55.1,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 30/100 (LOW)",
-        "R:R unfavorable (1:-1.00)",
-        "Volume confirms the move"
+        "Conviction 25/100 (LOW)",
+        "R:R unfavorable (1:-26.67)",
+        "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 246881.32096,
-    "pe": 51.046375,
+    "mcap_cr": 246718.3722496,
+    "pe": 51.012688,
     "roe": 23.019000000000002,
     "de": 0.20507999999999998,
     "sales_growth_yoy": 16.900000000000002,
@@ -304,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-08"
+    "Data as of 2026-12-10"
   ],
   "calibration": {
-    "bias_pct": 0.1016,
+    "bias_pct": -0.0256,
     "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-08",
+        "target_date": "2026-12-09",
+        "predicted_med": 2591.49,
+        "actual_close": 2575.800048828125,
+        "error_pct": -0.6054,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-07",
         "target_date": "2026-12-08",
@@ -484,20 +494,11 @@
         "error_pct": -0.3902,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-05",
-        "target_date": "2026-11-06",
-        "predicted_med": 2497.57,
-        "actual_close": 2546.0,
-        "error_pct": 1.9391,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.12,
-    "directional_accuracy_pct": 45.0,
+    "mae_pct": 1.05,
+    "directional_accuracy_pct": 50.0,
     "calibration_pct": 15.0
   }
 }

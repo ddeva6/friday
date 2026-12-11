@@ -1,9 +1,8 @@
 {
   "code": "GOLD1",
   "name": "GOLD1",
-  "last": 106.56,
+  "last": 106.47,
   "hist": [
-    107.06,
     107.78,
     110.41,
     112.05,
@@ -247,49 +246,50 @@
     103.52,
     107.14,
     106.67,
-    106.56
+    106.56,
+    106.47
   ],
   "med": [
-    105.92
+    105.74
   ],
   "up": [
-    106.26
+    105.88
   ],
   "lo": [
-    105.32
+    105.1
   ],
-  "ret": -0.6,
-  "cone_width_pct": 0.88,
-  "asof": "2026-12-09",
+  "ret": -0.69,
+  "cone_width_pct": 0.73,
+  "asof": "2026-12-10",
   "trading": {
-    "entry": 106.56,
-    "stop_loss": 105.32,
-    "exit": 105.92,
-    "risk": 1.24,
-    "reward": -0.64,
-    "risk_reward": -0.52,
-    "conviction": 35,
+    "entry": 106.47,
+    "stop_loss": 105.1,
+    "exit": 105.74,
+    "risk": 1.37,
+    "reward": -0.73,
+    "risk_reward": -0.53,
+    "conviction": 50,
     "volume": {
-      "latest": 2042857,
-      "avg_20d": 5455170,
-      "ratio": 0.37,
+      "latest": 2528153,
+      "avg_20d": 5473326,
+      "ratio": 0.46,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 112.87,
-      "ema_200": 118.85,
+      "ema_50": 112.62,
+      "ema_200": 118.79,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 44.0,
+      "rsi_14": 43.8,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 35/100 (LOW)",
+        "Conviction 50/100 (MEDIUM)",
         "Trend (BEARISH) agrees with the forecast",
-        "R:R unfavorable (1:-0.52)",
+        "R:R unfavorable (1:-0.53)",
         "Volume does not confirm the move"
       ]
     }
@@ -305,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-09"
+    "Data as of 2026-12-10"
   ],
   "calibration": {
-    "bias_pct": -0.7497,
+    "bias_pct": -0.8072,
     "coverage": 0.2,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-09",
+        "target_date": "2026-12-10",
+        "predicted_med": 105.92,
+        "actual_close": 106.47000122070312,
+        "error_pct": 0.5193,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-07",
         "target_date": "2026-12-08",
@@ -485,20 +494,11 @@
         "error_pct": -1.5563,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-04",
-        "target_date": "2026-11-05",
-        "predicted_med": 117.37,
-        "actual_close": 119.33000183105469,
-        "error_pct": 1.6699,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.54,
-    "directional_accuracy_pct": 50.0,
+    "mae_pct": 1.48,
+    "directional_accuracy_pct": 55.0,
     "calibration_pct": 20.0
   }
 }

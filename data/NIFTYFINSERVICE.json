@@ -1,9 +1,8 @@
 {
   "code": "NIFTYFINSERVICE",
   "name": "Nifty Financial Services",
-  "last": 1074.44,
+  "last": 1066.83,
   "hist": [
-    1160.73,
     1162.4,
     1171.15,
     1170.01,
@@ -247,28 +246,30 @@
     1076.52,
     1059.79,
     1070.43,
-    1074.44
+    1074.44,
+    1074.41,
+    1066.83
   ],
   "med": [
-    1076.43
+    1068.92
   ],
   "up": [
-    1082.11
+    1072.16
   ],
   "lo": [
-    1073.01
+    1063.8
   ],
-  "ret": 0.19,
-  "cone_width_pct": 0.85,
-  "asof": "2026-12-08",
+  "ret": 0.2,
+  "cone_width_pct": 0.78,
+  "asof": "2026-12-10",
   "trading": {
-    "entry": 1074.44,
-    "stop_loss": 1073.01,
-    "exit": 1076.43,
-    "risk": 1.43,
-    "reward": 1.99,
-    "risk_reward": 1.39,
-    "conviction": 40,
+    "entry": 1066.83,
+    "stop_loss": 1063.8,
+    "exit": 1068.92,
+    "risk": 3.03,
+    "reward": 2.09,
+    "risk_reward": 0.69,
+    "conviction": 25,
     "volume": {
       "latest": 0,
       "avg_20d": 0,
@@ -276,19 +277,19 @@
       "confirmed": false
     },
     "trend": {
-      "ema_50": 1063.06,
-      "ema_200": 1080.9,
+      "ema_50": 1063.63,
+      "ema_200": 1080.84,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 51.3,
+      "rsi_14": 48.8,
       "label": "NEUTRAL"
     },
     "verdict": {
-      "label": "NEUTRAL",
+      "label": "CAUTION",
       "reasons": [
-        "Conviction 40/100 (MEDIUM)",
-        "R:R favorable (1:1.39)",
+        "Conviction 25/100 (LOW)",
+        "R:R unfavorable (1:0.69)",
         "Volume does not confirm the move"
       ]
     }
@@ -304,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-08"
+    "Data as of 2026-12-10"
   ],
   "calibration": {
-    "bias_pct": 0.1253,
+    "bias_pct": -0.0079,
     "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-08",
+        "target_date": "2026-12-09",
+        "predicted_med": 1076.43,
+        "actual_close": 1074.4083429972331,
+        "error_pct": -0.1878,
+        "in_cone": true,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-07",
         "target_date": "2026-12-08",
@@ -484,19 +494,10 @@
         "error_pct": -0.2941,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-05",
-        "target_date": "2026-11-06",
-        "predicted_med": 1056.2,
-        "actual_close": 1082.3499933878581,
-        "error_pct": 2.4759,
-        "in_cone": true,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.27,
+    "mae_pct": 1.15,
     "directional_accuracy_pct": 45.0,
     "calibration_pct": 15.0
   }

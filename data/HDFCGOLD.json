@@ -1,9 +1,8 @@
 {
   "code": "HDFCGOLD",
   "name": "HDFCGOLD",
-  "last": 109.16,
+  "last": 109.0,
   "hist": [
-    109.7,
     110.53,
     113.1,
     114.55,
@@ -247,49 +246,50 @@
     106.13,
     109.65,
     109.2,
-    109.16
+    109.16,
+    109.0
   ],
   "med": [
-    108.5
+    108.24
   ],
   "up": [
-    108.7
+    108.22
   ],
   "lo": [
-    107.96
+    107.54
   ],
-  "ret": -0.6,
-  "cone_width_pct": 0.68,
-  "asof": "2026-12-09",
+  "ret": -0.7,
+  "cone_width_pct": 0.62,
+  "asof": "2026-12-10",
   "trading": {
-    "entry": 109.16,
-    "stop_loss": 107.96,
-    "exit": 108.5,
-    "risk": 1.2,
-    "reward": -0.66,
-    "risk_reward": -0.55,
-    "conviction": 35,
+    "entry": 109.0,
+    "stop_loss": 107.54,
+    "exit": 108.24,
+    "risk": 1.46,
+    "reward": -0.76,
+    "risk_reward": -0.52,
+    "conviction": 50,
     "volume": {
-      "latest": 3143048,
-      "avg_20d": 6234451,
-      "ratio": 0.5,
+      "latest": 4683915,
+      "avg_20d": 6275336,
+      "ratio": 0.75,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 115.56,
-      "ema_200": 121.71,
+      "ema_50": 115.31,
+      "ema_200": 121.65,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 43.6,
+      "rsi_14": 43.2,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 35/100 (LOW)",
+        "Conviction 50/100 (MEDIUM)",
         "Trend (BEARISH) agrees with the forecast",
-        "R:R unfavorable (1:-0.55)",
+        "R:R unfavorable (1:-0.52)",
         "Volume does not confirm the move"
       ]
     }
@@ -305,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-09"
+    "Data as of 2026-12-10"
   ],
   "calibration": {
-    "bias_pct": -0.7456,
+    "bias_pct": -0.8093,
     "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-09",
+        "target_date": "2026-12-10",
+        "predicted_med": 108.5,
+        "actual_close": 109.0,
+        "error_pct": 0.4608,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-07",
         "target_date": "2026-12-08",
@@ -485,20 +494,11 @@
         "error_pct": -1.3068,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-04",
-        "target_date": "2026-11-05",
-        "predicted_med": 119.99,
-        "actual_close": 122.06999969482422,
-        "error_pct": 1.7335,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.41,
-    "directional_accuracy_pct": 50.0,
+    "mae_pct": 1.35,
+    "directional_accuracy_pct": 55.0,
     "calibration_pct": 15.0
   }
 }

@@ -1,9 +1,8 @@
 {
   "code": "SHRIRAMFIN",
   "name": "SHRIRAMFIN",
-  "last": 913.85,
+  "last": 900.0,
   "hist": [
-    826.04,
     835.81,
     836.65,
     843.9,
@@ -247,56 +246,58 @@
     916.35,
     903.95,
     899.95,
-    913.85
+    913.85,
+    914.5,
+    900.0
   ],
   "med": [
-    914.27
+    902.98
   ],
   "up": [
-    910.71
+    897.32
   ],
   "lo": [
-    895.95
+    887.68
   ],
-  "ret": 0.05,
-  "cone_width_pct": 1.62,
-  "asof": "2026-12-08",
+  "ret": 0.33,
+  "cone_width_pct": 1.07,
+  "asof": "2026-12-10",
   "trading": {
-    "entry": 913.85,
-    "stop_loss": 895.95,
-    "exit": 914.27,
-    "risk": 17.9,
-    "reward": 0.42,
-    "risk_reward": 0.02,
-    "conviction": 20,
+    "entry": 900.0,
+    "stop_loss": 887.68,
+    "exit": 902.98,
+    "risk": 12.32,
+    "reward": 2.98,
+    "risk_reward": 0.24,
+    "conviction": 15,
     "volume": {
-      "latest": 8669177,
-      "avg_20d": 7287031,
-      "ratio": 1.19,
-      "confirmed": true
+      "latest": 4237255,
+      "avg_20d": 7516806,
+      "ratio": 0.56,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 946.9,
-      "ema_200": 964.15,
+      "ema_50": 943.84,
+      "ema_200": 963.86,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 44.3,
+      "rsi_14": 41.1,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 20/100 (LOW)",
+        "Conviction 15/100 (LOW)",
         "Trend (BEARISH) conflicts with the forecast",
-        "R:R unfavorable (1:0.02)",
-        "Volume confirms the move"
+        "R:R unfavorable (1:0.24)",
+        "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 215196.9849344,
-    "pe": 15.009027,
+    "mcap_cr": 210690.6771456,
+    "pe": 15.152309,
     "roe": 14.75,
     "de": 1.46073,
     "sales_growth_yoy": 37.9,
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-08"
+    "Data as of 2026-12-10"
   ],
   "calibration": {
-    "bias_pct": -0.3213,
+    "bias_pct": -0.3888,
     "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-08",
+        "target_date": "2026-12-09",
+        "predicted_med": 914.27,
+        "actual_close": 914.5,
+        "error_pct": 0.0252,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-07",
         "target_date": "2026-12-08",
@@ -485,19 +495,10 @@
         "error_pct": 1.6431,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-05",
-        "target_date": "2026-11-06",
-        "predicted_med": 948.11,
-        "actual_close": 961.1500244140625,
-        "error_pct": 1.3754,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.71,
+    "mae_pct": 1.65,
     "directional_accuracy_pct": 40.0,
     "calibration_pct": 15.0
   }

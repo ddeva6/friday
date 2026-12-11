@@ -1,9 +1,8 @@
 {
   "code": "NIFTYCONSUMPTION",
   "name": "Nifty Consumption",
-  "last": 12351.45,
+  "last": 12319.65,
   "hist": [
-    12075.1,
     12139.75,
     12211.9,
     12205.05,
@@ -245,26 +244,28 @@
     12254.95,
     12227.35,
     12299.85,
-    12351.45
+    12351.45,
+    12360.6,
+    12319.65
   ],
   "med": [
-    12351.32
+    12315.51
   ],
   "up": [
-    12498.86
+    12409.27
   ],
   "lo": [
-    12424.8
+    12353.67
   ],
-  "ret": 0.0,
-  "cone_width_pct": 0.6,
-  "asof": "2026-12-08",
+  "ret": -0.03,
+  "cone_width_pct": 0.45,
+  "asof": "2026-12-10",
   "trading": {
-    "entry": 12351.45,
-    "stop_loss": 12424.8,
-    "exit": 12351.32,
-    "risk": -73.35,
-    "reward": -0.13,
+    "entry": 12319.65,
+    "stop_loss": 12353.67,
+    "exit": 12315.51,
+    "risk": -34.02,
+    "reward": -4.14,
     "risk_reward": 0.0,
     "conviction": 15,
     "volume": {
@@ -274,18 +275,19 @@
       "confirmed": false
     },
     "trend": {
-      "ema_50": 11820.51,
-      "ema_200": 11657.31,
+      "ema_50": 11860.44,
+      "ema_200": 11676.46,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 62.5,
+      "rsi_14": 60.7,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
         "Conviction 15/100 (LOW)",
+        "Trend (BULLISH) conflicts with the forecast",
         "R:R not available",
         "Volume does not confirm the move"
       ]
@@ -302,16 +304,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-08"
+    "Data as of 2026-12-10"
   ],
   "calibration": {
-    "bias_pct": 0.2263,
+    "bias_pct": 0.1751,
     "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-08",
+        "target_date": "2026-12-09",
+        "predicted_med": 12351.32,
+        "actual_close": 12360.599609375,
+        "error_pct": 0.0751,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-07",
         "target_date": "2026-12-08",
@@ -482,20 +493,11 @@
         "error_pct": -0.3272,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-05",
-        "target_date": "2026-11-06",
-        "predicted_med": 11827.31,
-        "actual_close": 11957.25,
-        "error_pct": 1.0986,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 0.86,
-    "directional_accuracy_pct": 50.0,
+    "mae_pct": 0.8,
+    "directional_accuracy_pct": 45.0,
     "calibration_pct": 15.0
   }
 }

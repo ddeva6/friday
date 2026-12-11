@@ -1,9 +1,8 @@
 {
   "code": "ADANIPORTS",
   "name": "ADANIPORTS",
-  "last": 1907.1,
+  "last": 1882.8,
   "hist": [
-    1491.81,
     1497.69,
     1516.41,
     1506.25,
@@ -247,56 +246,58 @@
     1921.9,
     1917.0,
     1922.5,
-    1907.1
+    1907.1,
+    1909.0,
+    1882.8
   ],
   "med": [
-    1906.58
+    1884.66
   ],
   "up": [
-    1923.92
+    1898.9
   ],
   "lo": [
-    1907.66
+    1875.44
   ],
-  "ret": -0.03,
-  "cone_width_pct": 0.85,
-  "asof": "2026-12-08",
+  "ret": 0.1,
+  "cone_width_pct": 1.25,
+  "asof": "2026-12-10",
   "trading": {
-    "entry": 1907.1,
-    "stop_loss": 1907.66,
-    "exit": 1906.58,
-    "risk": -0.56,
-    "reward": -0.52,
-    "risk_reward": 0.0,
-    "conviction": 15,
+    "entry": 1882.8,
+    "stop_loss": 1875.44,
+    "exit": 1884.66,
+    "risk": 7.36,
+    "reward": 1.86,
+    "risk_reward": 0.25,
+    "conviction": 40,
     "volume": {
-      "latest": 1874237,
-      "avg_20d": 2718209,
-      "ratio": 0.69,
-      "confirmed": false
+      "latest": 6955146,
+      "avg_20d": 2553866,
+      "ratio": 2.72,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 1850.06,
-      "ema_200": 1728.37,
+      "ema_50": 1853.57,
+      "ema_200": 1732.19,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 54.8,
+      "rsi_14": 49.5,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 15/100 (LOW)",
-        "Trend (BULLISH) conflicts with the forecast",
-        "R:R not available",
-        "Volume does not confirm the move"
+        "Conviction 40/100 (MEDIUM)",
+        "Trend (BULLISH) agrees with the forecast",
+        "R:R unfavorable (1:0.25)",
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 439825.7799168,
-    "pe": 32.11642,
+    "mcap_cr": 432545.2808192,
+    "pe": 31.73428,
     "roe": 15.634999999999998,
     "de": 0.62663,
     "sales_growth_yoy": 23.7,
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-08"
+    "Data as of 2026-12-10"
   ],
   "calibration": {
-    "bias_pct": -0.0855,
-    "coverage": 0.1,
+    "bias_pct": -0.2301,
+    "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-08",
+        "target_date": "2026-12-09",
+        "predicted_med": 1906.58,
+        "actual_close": 1909.0,
+        "error_pct": 0.1269,
+        "in_cone": true,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-07",
         "target_date": "2026-12-08",
@@ -485,20 +495,11 @@
         "error_pct": 0.8482,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-05",
-        "target_date": "2026-11-06",
-        "predicted_med": 1879.86,
-        "actual_close": 1936.5999755859375,
-        "error_pct": 3.0183,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.03,
+    "mae_pct": 0.88,
     "directional_accuracy_pct": 50.0,
-    "calibration_pct": 10.0
+    "calibration_pct": 15.0
   }
 }

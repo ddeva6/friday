@@ -1,9 +1,8 @@
 {
   "code": "NIFTYENERGY",
   "name": "Nifty Energy",
-  "last": 37168.0,
+  "last": 36734.0,
   "hist": [
-    34635.25,
     34751.95,
     35039.85,
     35028.15,
@@ -245,49 +244,52 @@
     37256.95,
     37027.95,
     37127.95,
-    37168.0
+    37168.0,
+    36945.0,
+    36734.0
   ],
   "med": [
-    37148.87
+    36801.18
   ],
   "up": [
-    37324.75
+    36820.96
   ],
   "lo": [
-    37144.53
+    36649.74
   ],
-  "ret": -0.05,
-  "cone_width_pct": 0.48,
-  "asof": "2026-12-08",
+  "ret": 0.18,
+  "cone_width_pct": 0.47,
+  "asof": "2026-12-10",
   "trading": {
-    "entry": 37168.0,
-    "stop_loss": 37144.53,
-    "exit": 37148.87,
-    "risk": 23.47,
-    "reward": -19.13,
-    "risk_reward": -0.82,
-    "conviction": 55,
+    "entry": 36734.0,
+    "stop_loss": 36649.74,
+    "exit": 36801.18,
+    "risk": 84.26,
+    "reward": 67.18,
+    "risk_reward": 0.8,
+    "conviction": 40,
     "volume": {
-      "latest": 14081700,
-      "avg_20d": 2881035,
-      "ratio": 4.89,
-      "confirmed": true
+      "latest": 3191900,
+      "avg_20d": 3422585,
+      "ratio": 0.93,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 36965.05,
-      "ema_200": 37290.5,
-      "label": "RECOVERING"
+      "ema_50": 36955.24,
+      "ema_200": 37291.73,
+      "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 53.6,
+      "rsi_14": 46.7,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 55/100 (MEDIUM)",
-        "R:R unfavorable (1:-0.82)",
-        "Volume confirms the move"
+        "Conviction 40/100 (MEDIUM)",
+        "Trend (BEARISH) conflicts with the forecast",
+        "R:R unfavorable (1:0.80)",
+        "Volume does not confirm the move"
       ]
     }
   },
@@ -302,16 +304,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-08"
+    "Data as of 2026-12-10"
   ],
   "calibration": {
-    "bias_pct": 0.0249,
+    "bias_pct": -0.0096,
     "coverage": 0.3,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-08",
+        "target_date": "2026-12-09",
+        "predicted_med": 37148.87,
+        "actual_close": 36945.0,
+        "error_pct": -0.5488,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-07",
         "target_date": "2026-12-08",
@@ -482,19 +493,10 @@
         "error_pct": 0.9534,
         "in_cone": true,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-05",
-        "target_date": "2026-11-06",
-        "predicted_med": 36815.46,
-        "actual_close": 36867.30078125,
-        "error_pct": 0.1408,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 0.53,
+    "mae_pct": 0.55,
     "directional_accuracy_pct": 70.0,
     "calibration_pct": 30.0
   }
