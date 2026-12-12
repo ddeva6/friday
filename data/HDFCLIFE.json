@@ -1,9 +1,8 @@
 {
   "code": "HDFCLIFE",
   "name": "HDFCLIFE",
-  "last": 576.95,
+  "last": 580.75,
   "hist": [
-    772.45,
     774.74,
     769.96,
     761.64,
@@ -247,55 +246,56 @@
     575.9,
     586.15,
     582.7,
-    576.95
+    576.95,
+    580.75
   ],
   "med": [
-    579.19
+    582.42
   ],
   "up": [
-    582.85
+    587.64
   ],
   "lo": [
-    577.27
+    582.4
   ],
-  "ret": 0.39,
-  "cone_width_pct": 0.97,
-  "asof": "2026-12-09",
+  "ret": 0.29,
+  "cone_width_pct": 0.9,
+  "asof": "2026-12-10",
   "trading": {
-    "entry": 576.95,
-    "stop_loss": 577.27,
-    "exit": 579.19,
-    "risk": -0.32,
-    "reward": 2.24,
+    "entry": 580.75,
+    "stop_loss": 582.4,
+    "exit": 582.42,
+    "risk": -1.65,
+    "reward": 1.67,
     "risk_reward": 0.0,
-    "conviction": 30,
+    "conviction": 40,
     "volume": {
-      "latest": 3554716,
-      "avg_20d": 3244422,
-      "ratio": 1.1,
-      "confirmed": true
+      "latest": 2651264,
+      "avg_20d": 3297237,
+      "ratio": 0.8,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 565.64,
-      "ema_200": 592.67,
+      "ema_50": 566.23,
+      "ema_200": 592.75,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 51.0,
+      "rsi_14": 52.6,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 30/100 (LOW)",
+        "Conviction 40/100 (MEDIUM)",
         "R:R not available",
-        "Volume confirms the move"
+        "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 126278.4479232,
-    "pe": 61.383312,
+    "mcap_cr": 128570.2680576,
+    "pe": 62.497356,
     "roe": 11.256,
     "de": 0.15919,
     "sales_growth_yoy": 18.5,
@@ -304,16 +304,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-09"
+    "Data as of 2026-12-10"
   ],
   "calibration": {
-    "bias_pct": 0.2232,
-    "coverage": 0.2,
+    "bias_pct": 0.1883,
+    "coverage": 0.25,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-09",
+        "target_date": "2026-12-10",
+        "predicted_med": 579.19,
+        "actual_close": 580.75,
+        "error_pct": 0.2693,
+        "in_cone": true,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-08",
         "target_date": "2026-12-09",
@@ -484,20 +493,11 @@
         "error_pct": 2.1715,
         "in_cone": true,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-06",
-        "target_date": "2026-11-09",
-        "predicted_med": 559.98,
-        "actual_close": 565.4000244140625,
-        "error_pct": 0.9679,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.78,
-    "directional_accuracy_pct": 50.0,
-    "calibration_pct": 20.0
+    "mae_pct": 1.75,
+    "directional_accuracy_pct": 55.0,
+    "calibration_pct": 25.0
   }
 }
