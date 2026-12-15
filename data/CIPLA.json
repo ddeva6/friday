@@ -1,9 +1,8 @@
 {
   "code": "CIPLA",
   "name": "CIPLA",
-  "last": 1492.0,
+  "last": 1508.5,
   "hist": [
-    1503.3,
     1493.98,
     1485.66,
     1482.99,
@@ -247,42 +246,44 @@
     1488.0,
     1498.9,
     1487.0,
-    1492.0
+    1492.0,
+    1496.0,
+    1508.5
   ],
   "med": [
-    1490.32
+    1504.36
   ],
   "up": [
-    1516.92
+    1533.82
   ],
   "lo": [
-    1506.0
+    1521.92
   ],
-  "ret": -0.11,
-  "cone_width_pct": 0.73,
-  "asof": "2026-12-10",
+  "ret": -0.27,
+  "cone_width_pct": 0.79,
+  "asof": "2026-12-14",
   "trading": {
-    "entry": 1492.0,
-    "stop_loss": 1506.0,
-    "exit": 1490.32,
-    "risk": -14.0,
-    "reward": -1.68,
+    "entry": 1508.5,
+    "stop_loss": 1521.92,
+    "exit": 1504.36,
+    "risk": -13.42,
+    "reward": -4.14,
     "risk_reward": 0.0,
     "conviction": 15,
     "volume": {
-      "latest": 1604272,
-      "avg_20d": 1959568,
-      "ratio": 0.82,
+      "latest": 1271874,
+      "avg_20d": 1926624,
+      "ratio": 0.66,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 1414.97,
-      "ema_200": 1399.84,
+      "ema_50": 1421.69,
+      "ema_200": 1401.07,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 67.3,
-      "label": "NEUTRAL"
+      "rsi_14": 70.4,
+      "label": "OVERBOUGHT"
     },
     "verdict": {
       "label": "CAUTION",
@@ -295,8 +296,8 @@
     }
   },
   "fundamentals": {
-    "mcap_cr": 120860.639232,
-    "pe": 42.06974,
+    "mcap_cr": 123203.5250176,
+    "pe": 42.197014,
     "roe": 8.327,
     "de": 0.01969,
     "sales_growth_yoy": -1.0999999999999999,
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-10"
+    "Data as of 2026-12-14"
   ],
   "calibration": {
-    "bias_pct": 0.3391,
-    "coverage": 0.2,
+    "bias_pct": 0.3021,
+    "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-10",
+        "target_date": "2026-12-11",
+        "predicted_med": 1490.32,
+        "actual_close": 1496.0,
+        "error_pct": 0.3811,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-09",
         "target_date": "2026-12-10",
@@ -485,20 +495,11 @@
         "error_pct": -0.8177,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-09",
-        "target_date": "2026-11-11",
-        "predicted_med": 1404.14,
-        "actual_close": 1419.9000244140625,
-        "error_pct": 1.1224,
-        "in_cone": true,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.04,
-    "directional_accuracy_pct": 45.0,
-    "calibration_pct": 20.0
+    "mae_pct": 1.0,
+    "directional_accuracy_pct": 40.0,
+    "calibration_pct": 15.0
   }
 }

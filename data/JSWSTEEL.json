@@ -1,9 +1,8 @@
 {
   "code": "JSWSTEEL",
   "name": "JSWSTEEL",
-  "last": 1315.0,
+  "last": 1309.2,
   "hist": [
-    1119.07,
     1108.43,
     1076.42,
     1073.14,
@@ -247,56 +246,58 @@
     1346.9,
     1353.3,
     1358.6,
-    1315.0
+    1315.0,
+    1307.2,
+    1309.2
   ],
   "med": [
-    1314.48
+    1310.35
   ],
   "up": [
-    1314.38
+    1310.65
   ],
   "lo": [
-    1299.78
+    1299.71
   ],
-  "ret": -0.04,
-  "cone_width_pct": 1.11,
-  "asof": "2026-12-10",
+  "ret": 0.09,
+  "cone_width_pct": 0.84,
+  "asof": "2026-12-14",
   "trading": {
-    "entry": 1315.0,
-    "stop_loss": 1299.78,
-    "exit": 1314.48,
-    "risk": 15.22,
-    "reward": -0.52,
-    "risk_reward": -0.03,
-    "conviction": 15,
+    "entry": 1309.2,
+    "stop_loss": 1299.71,
+    "exit": 1310.35,
+    "risk": 9.49,
+    "reward": 1.15,
+    "risk_reward": 0.12,
+    "conviction": 35,
     "volume": {
-      "latest": 1238337,
-      "avg_20d": 2124325,
-      "ratio": 0.58,
+      "latest": 1100284,
+      "avg_20d": 2042868,
+      "ratio": 0.54,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 1302.6,
-      "ema_200": 1256.21,
+      "ema_50": 1303.03,
+      "ema_200": 1256.33,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 49.3,
+      "rsi_14": 47.9,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 15/100 (LOW)",
-        "Trend (BULLISH) conflicts with the forecast",
-        "R:R unfavorable (1:-0.03)",
+        "Conviction 35/100 (LOW)",
+        "Trend (BULLISH) agrees with the forecast",
+        "R:R unfavorable (1:0.12)",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 319202.7086848,
-    "pe": 11.186992,
+    "mcap_cr": 320472.5080064,
+    "pe": 11.231494,
     "roe": 31.928,
     "de": 0.61529,
     "sales_growth_yoy": 20.7,
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-10"
+    "Data as of 2026-12-14"
   ],
   "calibration": {
-    "bias_pct": -0.1448,
-    "coverage": 0.15,
+    "bias_pct": -0.1624,
+    "coverage": 0.2,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-10",
+        "target_date": "2026-12-11",
+        "predicted_med": 1314.48,
+        "actual_close": 1307.199951171875,
+        "error_pct": -0.5538,
+        "in_cone": true,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-08",
         "target_date": "2026-12-09",
@@ -485,20 +495,11 @@
         "error_pct": 0.6747,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-06",
-        "target_date": "2026-11-09",
-        "predicted_med": 1349.72,
-        "actual_close": 1347.0,
-        "error_pct": -0.2015,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.01,
+    "mae_pct": 1.03,
     "directional_accuracy_pct": 35.0,
-    "calibration_pct": 15.0
+    "calibration_pct": 20.0
   }
 }

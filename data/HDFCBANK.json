@@ -1,9 +1,8 @@
 {
   "code": "HDFCBANK",
   "name": "HDFCBANK",
-  "last": 854.0,
+  "last": 875.0,
   "hist": [
-    985.21,
     979.89,
     978.12,
     967.99,
@@ -247,56 +246,58 @@
     869.0,
     870.9,
     866.5,
-    854.0
+    854.0,
+    867.65,
+    875.0
   ],
   "med": [
-    856.36
+    873.32
   ],
   "up": [
-    867.96
+    890.38
   ],
   "lo": [
-    860.28
+    883.48
   ],
-  "ret": 0.28,
-  "cone_width_pct": 0.9,
-  "asof": "2026-12-10",
+  "ret": -0.19,
+  "cone_width_pct": 0.79,
+  "asof": "2026-12-14",
   "trading": {
-    "entry": 854.0,
-    "stop_loss": 860.28,
-    "exit": 856.36,
-    "risk": -6.28,
-    "reward": 2.36,
+    "entry": 875.0,
+    "stop_loss": 883.48,
+    "exit": 873.32,
+    "risk": -8.48,
+    "reward": -1.68,
     "risk_reward": 0.0,
-    "conviction": 35,
+    "conviction": 30,
     "volume": {
-      "latest": 23576197,
-      "avg_20d": 36588319,
-      "ratio": 0.64,
+      "latest": 14578449,
+      "avg_20d": 34345637,
+      "ratio": 0.42,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 793.91,
-      "ema_200": 793.13,
+      "ema_50": 799.87,
+      "ema_200": 794.23,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 61.4,
+      "rsi_14": 66.9,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 35/100 (LOW)",
-        "Trend (BULLISH) agrees with the forecast",
+        "Conviction 30/100 (LOW)",
+        "Trend (BULLISH) conflicts with the forecast",
         "R:R not available",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 1339209.1807744,
-    "pe": 18.965029,
+    "mcap_cr": 1358502.7694592,
+    "pe": 19.238253,
     "roe": 11.004999999999999,
     "de": "N/A",
     "sales_growth_yoy": 80.80000000000001,
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-10"
+    "Data as of 2026-12-14"
   ],
   "calibration": {
-    "bias_pct": 0.5544,
-    "coverage": 0.1,
+    "bias_pct": 0.5313,
+    "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-10",
+        "target_date": "2026-12-11",
+        "predicted_med": 856.36,
+        "actual_close": 867.6500244140625,
+        "error_pct": 1.3184,
+        "in_cone": true,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-08",
         "target_date": "2026-12-09",
@@ -485,20 +495,11 @@
         "error_pct": 1.6496,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-06",
-        "target_date": "2026-11-09",
-        "predicted_med": 784.18,
-        "actual_close": 798.1500244140625,
-        "error_pct": 1.7815,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.31,
-    "directional_accuracy_pct": 50.0,
-    "calibration_pct": 10.0
+    "mae_pct": 1.28,
+    "directional_accuracy_pct": 55.0,
+    "calibration_pct": 15.0
   }
 }
