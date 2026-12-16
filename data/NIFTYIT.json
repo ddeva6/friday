@@ -1,7 +1,7 @@
 {
   "code": "NIFTYIT",
   "name": "Nifty IT",
-  "last": 33937.5,
+  "last": 33867.05,
   "hist": [
     38062.5,
     38172.05,
@@ -246,48 +246,49 @@
     35143.75,
     34495.1,
     34191.65,
-    33937.5
+    33937.5,
+    33867.05
   ],
   "med": [
-    33935.43
+    33912.87
   ],
   "up": [
-    34308.45
+    34226.77
   ],
   "lo": [
-    33987.95
+    33922.91
   ],
-  "ret": -0.01,
-  "cone_width_pct": 0.94,
-  "asof": "2026-12-14",
+  "ret": 0.14,
+  "cone_width_pct": 0.9,
+  "asof": "2026-12-15",
   "trading": {
-    "entry": 33937.5,
-    "stop_loss": 33987.95,
-    "exit": 33935.43,
-    "risk": -50.45,
-    "reward": -2.07,
+    "entry": 33867.05,
+    "stop_loss": 33922.91,
+    "exit": 33912.87,
+    "risk": -55.86,
+    "reward": 45.82,
     "risk_reward": 0.0,
-    "conviction": 15,
+    "conviction": 35,
     "volume": {
-      "latest": 31200,
-      "avg_20d": 42535,
-      "ratio": 0.73,
+      "latest": 38000,
+      "avg_20d": 43065,
+      "ratio": 0.88,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 32130.61,
-      "ema_200": 31579.24,
+      "ema_50": 32198.7,
+      "ema_200": 31602.0,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 58.0,
+      "rsi_14": 57.3,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 15/100 (LOW)",
-        "Trend (BULLISH) conflicts with the forecast",
+        "Conviction 35/100 (LOW)",
+        "Trend (BULLISH) agrees with the forecast",
         "R:R not available",
         "Volume does not confirm the move"
       ]
@@ -304,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-14"
+    "Data as of 2026-12-15"
   ],
   "calibration": {
-    "bias_pct": 0.5913,
+    "bias_pct": 0.628,
     "coverage": 0.1,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-14",
+        "target_date": "2026-12-15",
+        "predicted_med": 33935.43,
+        "actual_close": 33867.05078125,
+        "error_pct": -0.2015,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-11",
         "target_date": "2026-12-14",
@@ -484,20 +494,11 @@
         "error_pct": -1.2391,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-11",
-        "target_date": "2026-11-12",
-        "predicted_med": 32466.94,
-        "actual_close": 32163.55078125,
-        "error_pct": -0.9345,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.63,
-    "directional_accuracy_pct": 35.0,
+    "mae_pct": 1.59,
+    "directional_accuracy_pct": 40.0,
     "calibration_pct": 10.0
   }
 }

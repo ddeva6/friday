@@ -1,7 +1,7 @@
 {
   "code": "NIFTYINFRA",
   "name": "Nifty Infrastructure",
-  "last": 9367.75,
+  "last": 9372.35,
   "hist": [
     9508.9,
     9495.55,
@@ -245,41 +245,42 @@
     9437.65,
     9311.75,
     9374.95,
-    9367.75
+    9367.75,
+    9372.35
   ],
   "med": [
-    9370.59
+    9378.52
   ],
   "up": [
-    9373.33
+    9380.38
   ],
   "lo": [
-    9333.71
+    9344.14
   ],
-  "ret": 0.03,
-  "cone_width_pct": 0.42,
-  "asof": "2026-12-14",
+  "ret": 0.07,
+  "cone_width_pct": 0.39,
+  "asof": "2026-12-15",
   "trading": {
-    "entry": 9367.75,
-    "stop_loss": 9333.71,
-    "exit": 9370.59,
-    "risk": 34.04,
-    "reward": 2.84,
-    "risk_reward": 0.08,
+    "entry": 9372.35,
+    "stop_loss": 9344.14,
+    "exit": 9378.52,
+    "risk": 28.21,
+    "reward": 6.17,
+    "risk_reward": 0.22,
     "conviction": 50,
     "volume": {
-      "latest": 2082000,
-      "avg_20d": 2984880,
-      "ratio": 0.7,
+      "latest": 2744800,
+      "avg_20d": 2997080,
+      "ratio": 0.92,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 9289.12,
-      "ema_200": 9252.52,
+      "ema_50": 9292.38,
+      "ema_200": 9253.71,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 48.9,
+      "rsi_14": 49.2,
       "label": "NEUTRAL"
     },
     "verdict": {
@@ -287,7 +288,7 @@
       "reasons": [
         "Conviction 50/100 (MEDIUM)",
         "Trend (BULLISH) agrees with the forecast",
-        "R:R unfavorable (1:0.08)",
+        "R:R unfavorable (1:0.22)",
         "Volume does not confirm the move"
       ]
     }
@@ -303,16 +304,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-14"
+    "Data as of 2026-12-15"
   ],
   "calibration": {
-    "bias_pct": -0.0732,
-    "coverage": 0.1,
+    "bias_pct": -0.0539,
+    "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-14",
+        "target_date": "2026-12-15",
+        "predicted_med": 9370.59,
+        "actual_close": 9372.349609375,
+        "error_pct": 0.0188,
+        "in_cone": true,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-11",
         "target_date": "2026-12-14",
@@ -483,20 +493,11 @@
         "error_pct": -0.262,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-11",
-        "target_date": "2026-11-12",
-        "predicted_med": 9548.15,
-        "actual_close": 9513.150390625,
-        "error_pct": -0.3666,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 0.6,
+    "mae_pct": 0.58,
     "directional_accuracy_pct": 55.0,
-    "calibration_pct": 10.0
+    "calibration_pct": 15.0
   }
 }
