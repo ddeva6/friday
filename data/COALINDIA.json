@@ -1,9 +1,8 @@
 {
   "code": "COALINDIA",
   "name": "COALINDIA",
-  "last": 387.75,
+  "last": 384.95,
   "hist": [
-    360.46,
     357.79,
     360.74,
     361.26,
@@ -248,55 +247,57 @@
     389.2,
     385.9,
     389.55,
-    387.75
+    387.75,
+    384.95
   ],
   "med": [
-    387.75
+    385.32
   ],
   "up": [
-    388.25
+    386.0
   ],
   "lo": [
-    385.89
+    382.58
   ],
-  "ret": 0.0,
-  "cone_width_pct": 0.61,
-  "asof": "2026-12-14",
+  "ret": 0.1,
+  "cone_width_pct": 0.89,
+  "asof": "2026-12-15",
   "trading": {
-    "entry": 387.75,
-    "stop_loss": 385.89,
-    "exit": 387.75,
-    "risk": 1.86,
-    "reward": 0.0,
-    "risk_reward": 0.0,
+    "entry": 384.95,
+    "stop_loss": 382.58,
+    "exit": 385.32,
+    "risk": 2.37,
+    "reward": 0.37,
+    "risk_reward": 0.16,
     "conviction": 30,
     "volume": {
-      "latest": 6503516,
-      "avg_20d": 9533090,
+      "latest": 6582288,
+      "avg_20d": 9624540,
       "ratio": 0.68,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 394.5,
-      "ema_200": 400.65,
+      "ema_50": 394.13,
+      "ema_200": 400.27,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 45.2,
+      "rsi_14": 42.3,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
         "Conviction 30/100 (LOW)",
-        "R:R not available",
+        "Trend (BEARISH) conflicts with the forecast",
+        "R:R unfavorable (1:0.16)",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 238928.9992192,
-    "pe": 7.161064,
+    "mcap_cr": 237758.0544,
+    "pe": 7.1259694,
     "roe": 28.326,
     "de": 0.12018000000000001,
     "sales_growth_yoy": 64.2,
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-14"
+    "Data as of 2026-12-15"
   ],
   "calibration": {
-    "bias_pct": -0.2188,
+    "bias_pct": -0.3287,
     "coverage": 0.1,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-14",
+        "target_date": "2026-12-15",
+        "predicted_med": 387.75,
+        "actual_close": 384.95001220703125,
+        "error_pct": -0.7221,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-10",
         "target_date": "2026-12-11",
@@ -485,19 +495,10 @@
         "error_pct": -0.1728,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-09",
-        "target_date": "2026-11-11",
-        "predicted_med": 400.39,
-        "actual_close": 406.29998779296875,
-        "error_pct": 1.4761,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 0.72,
+    "mae_pct": 0.68,
     "directional_accuracy_pct": 60.0,
     "calibration_pct": 10.0
   }

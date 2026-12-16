@@ -1,9 +1,8 @@
 {
   "code": "NESTLEIND",
   "name": "NESTLEIND",
-  "last": 1287.7,
+  "last": 1287.3,
   "hist": [
-    1230.91,
     1228.03,
     1222.1,
     1221.01,
@@ -247,56 +246,57 @@
     1306.0,
     1297.0,
     1282.8,
-    1287.7
+    1287.7,
+    1287.3
   ],
   "med": [
-    1289.91
+    1288.95
   ],
   "up": [
-    1294.23
+    1289.85
   ],
   "lo": [
-    1282.15
+    1281.51
   ],
-  "ret": 0.17,
-  "cone_width_pct": 0.94,
-  "asof": "2026-12-11",
+  "ret": 0.13,
+  "cone_width_pct": 0.65,
+  "asof": "2026-12-14",
   "trading": {
-    "entry": 1287.7,
-    "stop_loss": 1282.15,
-    "exit": 1289.91,
-    "risk": 5.55,
-    "reward": 2.21,
-    "risk_reward": 0.4,
-    "conviction": 40,
+    "entry": 1287.3,
+    "stop_loss": 1281.51,
+    "exit": 1288.95,
+    "risk": 5.79,
+    "reward": 1.65,
+    "risk_reward": 0.28,
+    "conviction": 30,
     "volume": {
-      "latest": 609910,
-      "avg_20d": 1252383,
-      "ratio": 0.49,
+      "latest": 752362,
+      "avg_20d": 1221870,
+      "ratio": 0.62,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 1303.16,
-      "ema_200": 1335.05,
+      "ema_50": 1302.53,
+      "ema_200": 1334.33,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 48.5,
+      "rsi_14": 48.4,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 40/100 (MEDIUM)",
+        "Conviction 30/100 (LOW)",
         "Trend (BEARISH) conflicts with the forecast",
-        "R:R unfavorable (1:0.40)",
+        "R:R unfavorable (1:0.28)",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 250025.2401664,
-    "pe": 61.275993,
+    "mcap_cr": 250545.8843648,
+    "pe": 61.490776,
     "roe": 79.863,
     "de": 0.08035,
     "sales_growth_yoy": 20.3,
@@ -305,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-11"
+    "Data as of 2026-12-14"
   ],
   "calibration": {
-    "bias_pct": 0.0826,
-    "coverage": 0.35,
+    "bias_pct": 0.0686,
+    "coverage": 0.4,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-11",
+        "target_date": "2026-12-14",
+        "predicted_med": 1289.91,
+        "actual_close": 1287.300048828125,
+        "error_pct": -0.2023,
+        "in_cone": true,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-10",
         "target_date": "2026-12-11",
@@ -485,20 +494,11 @@
         "error_pct": -1.5921,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-09",
-        "target_date": "2026-11-11",
-        "predicted_med": 1287.0,
-        "actual_close": 1288.0,
-        "error_pct": 0.0777,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.14,
-    "directional_accuracy_pct": 70.0,
-    "calibration_pct": 35.0
+    "mae_pct": 1.15,
+    "directional_accuracy_pct": 65.0,
+    "calibration_pct": 40.0
   }
 }
