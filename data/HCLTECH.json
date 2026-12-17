@@ -1,9 +1,8 @@
 {
   "code": "HCLTECH",
   "name": "HCLTECH",
-  "last": 1528.8,
+  "last": 1462.0,
   "hist": [
-    1578.7,
     1581.86,
     1587.97,
     1569.81,
@@ -248,56 +247,57 @@
     1556.5,
     1536.1,
     1521.0,
-    1528.8
+    1528.8,
+    1462.0
   ],
   "med": [
-    1530.31
+    1473.6
   ],
   "up": [
-    1564.77
+    1476.74
   ],
   "lo": [
-    1547.07
+    1450.92
   ],
-  "ret": 0.1,
-  "cone_width_pct": 1.16,
-  "asof": "2026-12-15",
+  "ret": 0.79,
+  "cone_width_pct": 1.77,
+  "asof": "2026-12-16",
   "trading": {
-    "entry": 1528.8,
-    "stop_loss": 1547.07,
-    "exit": 1530.31,
-    "risk": -18.27,
-    "reward": 1.51,
-    "risk_reward": 0.0,
-    "conviction": 35,
+    "entry": 1462.0,
+    "stop_loss": 1450.92,
+    "exit": 1473.6,
+    "risk": 11.08,
+    "reward": 11.6,
+    "risk_reward": 1.05,
+    "conviction": 55,
     "volume": {
-      "latest": 2833829,
-      "avg_20d": 3785066,
-      "ratio": 0.75,
-      "confirmed": false
+      "latest": 3841684,
+      "avg_20d": 3820552,
+      "ratio": 1.01,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 1405.91,
-      "ema_200": 1347.23,
+      "ema_50": 1408.11,
+      "ema_200": 1348.64,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 60.6,
+      "rsi_14": 51.2,
       "label": "NEUTRAL"
     },
     "verdict": {
-      "label": "CAUTION",
+      "label": "NEUTRAL",
       "reasons": [
-        "Conviction 35/100 (LOW)",
+        "Conviction 55/100 (MEDIUM)",
         "Trend (BULLISH) agrees with the forecast",
-        "R:R not available",
-        "Volume does not confirm the move"
+        "R:R favorable (1:1.05)",
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 395708.6486528,
-    "pe": 21.63042,
+    "mcap_cr": 387994.7730944,
+    "pe": 21.20876,
     "roe": 24.648,
     "de": 0.07905000000000001,
     "sales_growth_yoy": 2.1999999999999997,
@@ -306,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-15"
+    "Data as of 2026-12-16"
   ],
   "calibration": {
-    "bias_pct": 0.8892,
+    "bias_pct": 0.7541,
     "coverage": 0.3,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-15",
+        "target_date": "2026-12-16",
+        "predicted_med": 1530.31,
+        "actual_close": 1462.0,
+        "error_pct": -4.4638,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-14",
         "target_date": "2026-12-15",
@@ -486,19 +495,10 @@
         "error_pct": -0.6582,
         "in_cone": true,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-11",
-        "target_date": "2026-11-12",
-        "predicted_med": 1405.56,
-        "actual_close": 1380.800048828125,
-        "error_pct": -1.7616,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 2.19,
+    "mae_pct": 2.33,
     "directional_accuracy_pct": 30.0,
     "calibration_pct": 30.0
   }

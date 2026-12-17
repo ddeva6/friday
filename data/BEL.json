@@ -1,9 +1,8 @@
 {
   "code": "BEL",
   "name": "BEL",
-  "last": 426.9,
+  "last": 423.2,
   "hist": [
-    385.83,
     383.44,
     381.31,
     390.65,
@@ -248,55 +247,56 @@
     419.3,
     421.0,
     424.4,
-    426.9
+    426.9,
+    423.2
   ],
   "med": [
-    425.23
+    421.86
   ],
   "up": [
-    434.73
+    427.84
   ],
   "lo": [
-    430.01
+    425.02
   ],
-  "ret": -0.39,
-  "cone_width_pct": 1.11,
-  "asof": "2026-12-15",
+  "ret": -0.32,
+  "cone_width_pct": 0.67,
+  "asof": "2026-12-16",
   "trading": {
-    "entry": 426.9,
-    "stop_loss": 430.01,
-    "exit": 425.23,
-    "risk": -3.11,
-    "reward": -1.67,
+    "entry": 423.2,
+    "stop_loss": 425.02,
+    "exit": 421.86,
+    "risk": -1.82,
+    "reward": -1.34,
     "risk_reward": 0.0,
-    "conviction": 25,
+    "conviction": 40,
     "volume": {
-      "latest": 7287700,
-      "avg_20d": 11793827,
-      "ratio": 0.62,
+      "latest": 9914799,
+      "avg_20d": 11814016,
+      "ratio": 0.84,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 402.7,
-      "ema_200": 403.59,
+      "ema_50": 403.51,
+      "ema_200": 403.58,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 65.9,
+      "rsi_14": 61.8,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 25/100 (LOW)",
+        "Conviction 40/100 (MEDIUM)",
         "R:R not available",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 309349.842944,
-    "pe": 48.365715,
+    "mcap_cr": 309203.6452352,
+    "pe": 48.342857,
     "roe": 26.748,
     "de": 0.0032400000000000003,
     "sales_growth_yoy": 26.5,
@@ -305,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-15"
+    "Data as of 2026-12-16"
   ],
   "calibration": {
-    "bias_pct": 0.1315,
-    "coverage": 0.2,
+    "bias_pct": 0.0184,
+    "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-15",
+        "target_date": "2026-12-16",
+        "predicted_med": 425.23,
+        "actual_close": 423.20001220703125,
+        "error_pct": -0.4774,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-14",
         "target_date": "2026-12-15",
@@ -485,20 +494,11 @@
         "error_pct": -0.5952,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-11",
-        "target_date": "2026-11-12",
-        "predicted_med": 397.7,
-        "actual_close": 404.79998779296875,
-        "error_pct": 1.7853,
-        "in_cone": true,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 0.95,
-    "directional_accuracy_pct": 50.0,
-    "calibration_pct": 20.0
+    "mae_pct": 0.89,
+    "directional_accuracy_pct": 55.0,
+    "calibration_pct": 15.0
   }
 }

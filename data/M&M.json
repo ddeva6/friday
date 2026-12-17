@@ -1,9 +1,8 @@
 {
   "code": "M&M",
   "name": "M&M",
-  "last": 3523.2,
+  "last": 3489.2,
   "hist": [
-    3583.37,
     3575.25,
     3549.33,
     3566.15,
@@ -248,56 +247,57 @@
     3406.0,
     3480.0,
     3525.0,
-    3523.2
+    3523.2,
+    3489.2
   ],
   "med": [
-    3498.09
+    3472.77
   ],
   "up": [
-    3560.29
+    3516.95
   ],
   "lo": [
-    3535.05
+    3487.59
   ],
-  "ret": -0.71,
-  "cone_width_pct": 0.72,
-  "asof": "2026-12-15",
+  "ret": -0.47,
+  "cone_width_pct": 0.84,
+  "asof": "2026-12-16",
   "trading": {
-    "entry": 3523.2,
-    "stop_loss": 3535.05,
-    "exit": 3498.09,
-    "risk": -11.85,
-    "reward": -25.11,
-    "risk_reward": 0.0,
-    "conviction": 20,
+    "entry": 3489.2,
+    "stop_loss": 3487.59,
+    "exit": 3472.77,
+    "risk": 1.61,
+    "reward": -16.43,
+    "risk_reward": -10.2,
+    "conviction": 15,
     "volume": {
-      "latest": 2482065,
-      "avg_20d": 2222452,
-      "ratio": 1.12,
-      "confirmed": true
+      "latest": 1330229,
+      "avg_20d": 2284216,
+      "ratio": 0.58,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 3276.41,
-      "ema_200": 3234.18,
+      "ema_50": 3284.76,
+      "ema_200": 3236.03,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 64.6,
+      "rsi_14": 60.8,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 20/100 (LOW)",
+        "Conviction 15/100 (LOW)",
         "Trend (BULLISH) conflicts with the forecast",
-        "R:R not available",
-        "Volume confirms the move"
+        "R:R unfavorable (1:-10.20)",
+        "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 418969.944064,
-    "pe": 20.209673,
+    "mcap_cr": 419354.1947392,
+    "pe": 20.030972,
     "roe": 20.074,
     "de": 1.3332499999999998,
     "sales_growth_yoy": 25.6,
@@ -306,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-15"
+    "Data as of 2026-12-16"
   ],
   "calibration": {
-    "bias_pct": -0.0357,
+    "bias_pct": 0.0111,
     "coverage": 0.05,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-15",
+        "target_date": "2026-12-16",
+        "predicted_med": 3498.09,
+        "actual_close": 3489.199951171875,
+        "error_pct": -0.2541,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-14",
         "target_date": "2026-12-15",
@@ -486,19 +495,10 @@
         "error_pct": -1.338,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-11",
-        "target_date": "2026-11-12",
-        "predicted_med": 3439.91,
-        "actual_close": 3399.0,
-        "error_pct": -1.1893,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.28,
+    "mae_pct": 1.23,
     "directional_accuracy_pct": 50.0,
     "calibration_pct": 5.0
   }
