@@ -1,11 +1,8 @@
 {
   "code": "CIPLA",
   "name": "CIPLA",
-  "last": 1508.4,
+  "last": 1589.5,
   "hist": [
-    1482.99,
-    1484.97,
-    1503.0,
     1498.84,
     1486.75,
     1482.39,
@@ -248,74 +245,85 @@
     1496.0,
     1508.5,
     1523.0,
-    1508.4
+    1508.4,
+    1520.5,
+    1589.5
   ],
   "med": [
-    1508.31
+    1576.86
   ],
   "up": [
-    1532.43
+    1628.34
   ],
   "lo": [
-    1522.83
+    1614.8
   ],
-  "ret": -0.01,
-  "cone_width_pct": 0.64,
-  "asof": "2026-12-16",
+  "ret": -0.8,
+  "cone_width_pct": 0.85,
+  "asof": "2026-12-18",
   "trading": {
-    "entry": 1508.4,
-    "stop_loss": 1522.83,
-    "exit": 1508.31,
-    "risk": -14.43,
-    "reward": -0.09,
+    "entry": 1589.5,
+    "stop_loss": 1614.8,
+    "exit": 1576.86,
+    "risk": -25.3,
+    "reward": -12.64,
     "risk_reward": 0.0,
-    "conviction": 15,
+    "conviction": 20,
     "volume": {
-      "latest": 1339715,
-      "avg_20d": 1967697,
-      "ratio": 0.68,
-      "confirmed": false
+      "latest": 4638622,
+      "avg_20d": 1900782,
+      "ratio": 2.44,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 1428.91,
-      "ema_200": 1402.41,
+      "ema_50": 1438.66,
+      "ema_200": 1406.78,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 66.8,
-      "label": "NEUTRAL"
+      "rsi_14": 78.4,
+      "label": "OVERBOUGHT"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 15/100 (LOW)",
+        "Conviction 20/100 (LOW)",
         "Trend (BULLISH) conflicts with the forecast",
         "R:R not available",
-        "Volume does not confirm the move"
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 122839.9706112,
-    "pe": 42.424664,
+    "mcap_cr": 123251.9954432,
+    "pe": 40.715237,
     "roe": 8.327,
     "de": 0.01969,
     "sales_growth_yoy": -1.0999999999999999,
-    "hi_52w": 1523.0,
+    "hi_52w": 1589.5,
     "lo_52w": 1181.3175048828125
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-16"
+    "Data as of 2026-12-18"
   ],
   "calibration": {
-    "bias_pct": 0.4402,
-    "coverage": 0.2,
+    "bias_pct": 0.4883,
+    "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-16",
+        "target_date": "2026-12-17",
+        "predicted_med": 1508.31,
+        "actual_close": 1520.5,
+        "error_pct": 0.8082,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-15",
         "target_date": "2026-12-16",
@@ -486,20 +494,11 @@
         "error_pct": -0.8083,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-13",
-        "target_date": "2026-11-16",
-        "predicted_med": 1396.66,
-        "actual_close": 1394.5,
-        "error_pct": -0.1547,
-        "in_cone": true,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 0.99,
-    "directional_accuracy_pct": 45.0,
-    "calibration_pct": 20.0
+    "mae_pct": 1.02,
+    "directional_accuracy_pct": 40.0,
+    "calibration_pct": 15.0
   }
 }

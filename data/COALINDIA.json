@@ -1,11 +1,8 @@
 {
   "code": "COALINDIA",
   "name": "COALINDIA",
-  "last": 382.2,
+  "last": 388.15,
   "hist": [
-    360.74,
-    361.26,
-    361.54,
     362.15,
     375.42,
     377.25,
@@ -16,7 +13,7 @@
     375.46,
     401.2,
     400.78,
-    400.41,
+    400.4,
     404.72,
     398.72,
     392.25,
@@ -248,74 +245,85 @@
     389.55,
     387.75,
     384.95,
-    382.2
+    382.2,
+    387.3,
+    388.15
   ],
   "med": [
-    382.75
+    387.04
   ],
   "up": [
-    382.13
+    388.18
   ],
   "lo": [
-    379.41
+    385.24
   ],
-  "ret": 0.14,
-  "cone_width_pct": 0.71,
-  "asof": "2026-12-16",
+  "ret": -0.29,
+  "cone_width_pct": 0.76,
+  "asof": "2026-12-18",
   "trading": {
-    "entry": 382.2,
-    "stop_loss": 379.41,
-    "exit": 382.75,
-    "risk": 2.79,
-    "reward": 0.55,
-    "risk_reward": 0.2,
-    "conviction": 30,
+    "entry": 388.15,
+    "stop_loss": 385.24,
+    "exit": 387.04,
+    "risk": 2.91,
+    "reward": -1.11,
+    "risk_reward": -0.38,
+    "conviction": 50,
     "volume": {
-      "latest": 6278387,
-      "avg_20d": 9045050,
+      "latest": 5496604,
+      "avg_20d": 8019632,
       "ratio": 0.69,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 393.66,
-      "ema_200": 400.34,
+      "ema_50": 393.2,
+      "ema_200": 400.21,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 39.6,
+      "rsi_14": 47.5,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 30/100 (LOW)",
-        "Trend (BEARISH) conflicts with the forecast",
-        "R:R unfavorable (1:0.20)",
+        "Conviction 50/100 (MEDIUM)",
+        "Trend (BEARISH) agrees with the forecast",
+        "R:R unfavorable (1:-0.38)",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 238682.4527872,
-    "pe": 7.1536756,
+    "mcap_cr": 238435.958784,
+    "pe": 7.1462874,
     "roe": 28.326,
     "de": 0.12018000000000001,
     "sales_growth_yoy": 64.2,
     "hi_52w": 457.5683288574219,
-    "lo_52w": 360.7442626953125
+    "lo_52w": 362.15069580078125
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-16"
+    "Data as of 2026-12-18"
   ],
   "calibration": {
-    "bias_pct": -0.3606,
+    "bias_pct": -0.2995,
     "coverage": 0.1,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-16",
+        "target_date": "2026-12-17",
+        "predicted_med": 382.75,
+        "actual_close": 387.29998779296875,
+        "error_pct": 1.1888,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-15",
         "target_date": "2026-12-16",
@@ -486,19 +494,10 @@
         "error_pct": -1.4675,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-12",
-        "target_date": "2026-11-13",
-        "predicted_med": 403.63,
-        "actual_close": 403.5,
-        "error_pct": -0.0322,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 0.71,
+    "mae_pct": 0.77,
     "directional_accuracy_pct": 55.0,
     "calibration_pct": 10.0
   }

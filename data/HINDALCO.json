@@ -1,11 +1,8 @@
 {
   "code": "HINDALCO",
   "name": "HINDALCO",
-  "last": 925.0,
+  "last": 925.6,
   "hist": [
-    844.4,
-    852.25,
-    847.58,
     860.06,
     859.37,
     859.96,
@@ -248,56 +245,58 @@
     905.45,
     924.7,
     923.95,
-    925.0
+    925.0,
+    914.15,
+    925.6
   ],
   "med": [
-    921.62
+    922.8
   ],
   "up": [
-    928.08
+    929.74
   ],
   "lo": [
-    921.76
+    920.04
   ],
-  "ret": -0.37,
-  "cone_width_pct": 0.68,
-  "asof": "2026-12-16",
+  "ret": -0.3,
+  "cone_width_pct": 1.05,
+  "asof": "2026-12-18",
   "trading": {
-    "entry": 925.0,
-    "stop_loss": 921.76,
-    "exit": 921.62,
-    "risk": 3.24,
-    "reward": -3.38,
-    "risk_reward": -1.04,
-    "conviction": 50,
+    "entry": 925.6,
+    "stop_loss": 920.04,
+    "exit": 922.8,
+    "risk": 5.56,
+    "reward": -2.8,
+    "risk_reward": -0.5,
+    "conviction": 55,
     "volume": {
-      "latest": 5318663,
-      "avg_20d": 7182895,
-      "ratio": 0.74,
-      "confirmed": false
+      "latest": 9269925,
+      "avg_20d": 7028301,
+      "ratio": 1.32,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 927.78,
-      "ema_200": 949.19,
+      "ema_50": 927.18,
+      "ema_200": 949.96,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 51.7,
+      "rsi_14": 51.9,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 50/100 (MEDIUM)",
+        "Conviction 55/100 (MEDIUM)",
         "Trend (BEARISH) agrees with the forecast",
-        "R:R unfavorable (1:-1.04)",
-        "Volume does not confirm the move"
+        "R:R unfavorable (1:-0.50)",
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 202926.4175104,
-    "pe": 10.60007,
+    "mcap_cr": 204225.0264576,
+    "pe": 10.667904,
     "roe": 13.031,
     "de": 0.7414499999999999,
     "sales_growth_yoy": 38.800000000000004,
@@ -306,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-16"
+    "Data as of 2026-12-18"
   ],
   "calibration": {
-    "bias_pct": -0.326,
+    "bias_pct": -0.2436,
     "coverage": 0.35,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-16",
+        "target_date": "2026-12-17",
+        "predicted_med": 921.62,
+        "actual_close": 914.1500244140625,
+        "error_pct": -0.8105,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-15",
         "target_date": "2026-12-16",
@@ -486,20 +494,11 @@
         "error_pct": -0.3148,
         "in_cone": true,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-13",
-        "target_date": "2026-11-16",
-        "predicted_med": 946.57,
-        "actual_close": 923.2999877929688,
-        "error_pct": -2.4584,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.24,
-    "directional_accuracy_pct": 60.0,
+    "mae_pct": 1.16,
+    "directional_accuracy_pct": 65.0,
     "calibration_pct": 35.0
   }
 }

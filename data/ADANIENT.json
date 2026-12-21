@@ -1,11 +1,8 @@
 {
   "code": "ADANIENT",
   "name": "ADANIENT",
-  "last": 2423.9,
+  "last": 2385.8,
   "hist": [
-    2231.5,
-    2228.3,
-    2238.0,
     2262.49,
     2247.79,
     2221.71,
@@ -248,56 +245,58 @@
     2475.4,
     2466.0,
     2444.7,
-    2423.9
+    2423.9,
+    2401.7,
+    2385.8
   ],
   "med": [
-    2426.86
+    2386.26
   ],
   "up": [
-    2378.68
+    2324.34
   ],
   "lo": [
-    2336.24
+    2304.32
   ],
-  "ret": 0.12,
-  "cone_width_pct": 1.75,
-  "asof": "2026-12-16",
+  "ret": 0.02,
+  "cone_width_pct": 0.84,
+  "asof": "2026-12-18",
   "trading": {
-    "entry": 2423.9,
-    "stop_loss": 2336.24,
-    "exit": 2426.86,
-    "risk": 87.66,
-    "reward": 2.96,
-    "risk_reward": 0.03,
-    "conviction": 15,
+    "entry": 2385.8,
+    "stop_loss": 2304.32,
+    "exit": 2386.26,
+    "risk": 81.48,
+    "reward": 0.46,
+    "risk_reward": 0.01,
+    "conviction": 20,
     "volume": {
-      "latest": 1301169,
-      "avg_20d": 1717683,
-      "ratio": 0.76,
-      "confirmed": false
+      "latest": 1859403,
+      "avg_20d": 1677838,
+      "ratio": 1.11,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 2652.86,
-      "ema_200": 2666.48,
+      "ema_50": 2632.93,
+      "ema_200": 2663.75,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 25.5,
+      "rsi_14": 22.8,
       "label": "OVERSOLD"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 15/100 (LOW)",
+        "Conviction 20/100 (LOW)",
         "Trend (BEARISH) conflicts with the forecast",
-        "R:R unfavorable (1:0.03)",
-        "Volume does not confirm the move"
+        "R:R unfavorable (1:0.01)",
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 325123.5454976,
-    "pe": 51.198036,
+    "mcap_cr": 306726.4892928,
+    "pe": 48.622322,
     "roe": 6.436,
     "de": 1.13711,
     "sales_growth_yoy": 75.1,
@@ -306,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-16"
+    "Data as of 2026-12-18"
   ],
   "calibration": {
-    "bias_pct": -0.8494,
+    "bias_pct": -0.8036,
     "coverage": 0.35,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-16",
+        "target_date": "2026-12-17",
+        "predicted_med": 2426.86,
+        "actual_close": 2401.699951171875,
+        "error_pct": -1.0367,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-15",
         "target_date": "2026-12-16",
@@ -486,19 +494,10 @@
         "error_pct": -1.3673,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-12",
-        "target_date": "2026-11-13",
-        "predicted_med": 2741.55,
-        "actual_close": 2688.0,
-        "error_pct": -1.9533,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.19,
+    "mae_pct": 1.14,
     "directional_accuracy_pct": 30.0,
     "calibration_pct": 35.0
   }

@@ -1,11 +1,8 @@
 {
   "code": "JIOFIN",
   "name": "JIOFIN",
-  "last": 210.55,
+  "last": 210.12,
   "hist": [
-    292.47,
-    291.62,
-    296.26,
     298.05,
     298.0,
     298.2,
@@ -248,55 +245,58 @@
     213.1,
     212.49,
     212.45,
-    210.55
+    210.55,
+    211.2,
+    210.12
   ],
   "med": [
-    210.56
+    210.1
   ],
   "up": [
-    208.88
+    208.72
   ],
   "lo": [
-    207.36
+    207.24
   ],
-  "ret": 0.0,
-  "cone_width_pct": 0.72,
-  "asof": "2026-12-16",
+  "ret": -0.01,
+  "cone_width_pct": 0.7,
+  "asof": "2026-12-18",
   "trading": {
-    "entry": 210.55,
-    "stop_loss": 207.36,
-    "exit": 210.56,
-    "risk": 3.19,
-    "reward": 0.01,
-    "risk_reward": 0.0,
-    "conviction": 30,
+    "entry": 210.12,
+    "stop_loss": 207.24,
+    "exit": 210.1,
+    "risk": 2.88,
+    "reward": -0.02,
+    "risk_reward": -0.01,
+    "conviction": 55,
     "volume": {
-      "latest": 7929142,
-      "avg_20d": 10057811,
-      "ratio": 0.79,
-      "confirmed": false
+      "latest": 14487062,
+      "avg_20d": 9771587,
+      "ratio": 1.48,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 220.4,
-      "ema_200": 236.82,
+      "ema_50": 219.65,
+      "ema_200": 236.78,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 36.7,
+      "rsi_14": 36.6,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 30/100 (LOW)",
-        "R:R not available",
-        "Volume does not confirm the move"
+        "Conviction 55/100 (MEDIUM)",
+        "Trend (BEARISH) agrees with the forecast",
+        "R:R unfavorable (1:-0.01)",
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 144738.3400448,
-    "pe": 80.30418,
+    "mcap_cr": 140146.7437056,
+    "pe": 77.75665,
     "roe": 1.2949999,
     "de": 0.31949,
     "sales_growth_yoy": 26.700000000000003,
@@ -305,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-16"
+    "Data as of 2026-12-18"
   ],
   "calibration": {
-    "bias_pct": -0.5981,
+    "bias_pct": -0.5361,
     "coverage": 0.25,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-16",
+        "target_date": "2026-12-17",
+        "predicted_med": 210.56,
+        "actual_close": 211.1999969482422,
+        "error_pct": 0.3039,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-15",
         "target_date": "2026-12-16",
@@ -485,19 +494,10 @@
         "error_pct": -0.4975,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-12",
-        "target_date": "2026-11-13",
-        "predicted_med": 229.65,
-        "actual_close": 227.5,
-        "error_pct": -0.9362,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.06,
+    "mae_pct": 1.03,
     "directional_accuracy_pct": 65.0,
     "calibration_pct": 25.0
   }
