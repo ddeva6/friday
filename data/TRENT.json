@@ -1,7 +1,7 @@
 {
   "code": "TRENT",
   "name": "TRENT",
-  "last": 3195.9,
+  "last": 3235.0,
   "hist": [
     4200.59,
     4183.22,
@@ -247,56 +247,57 @@
     3204.2,
     3155.3,
     3221.0,
-    3195.9
+    3195.9,
+    3235.0
   ],
   "med": [
-    3201.36
+    3233.68
   ],
   "up": [
-    3221.42
+    3255.52
   ],
   "lo": [
-    3161.82
+    3211.08
   ],
-  "ret": 0.17,
-  "cone_width_pct": 1.86,
-  "asof": "2026-12-18",
+  "ret": -0.04,
+  "cone_width_pct": 1.37,
+  "asof": "2026-12-21",
   "trading": {
-    "entry": 3195.9,
-    "stop_loss": 3161.82,
-    "exit": 3201.36,
-    "risk": 34.08,
-    "reward": 5.46,
-    "risk_reward": 0.16,
-    "conviction": 55,
+    "entry": 3235.0,
+    "stop_loss": 3211.08,
+    "exit": 3233.68,
+    "risk": 23.92,
+    "reward": -1.32,
+    "risk_reward": -0.06,
+    "conviction": 30,
     "volume": {
-      "latest": 11116751,
-      "avg_20d": 929709,
-      "ratio": 11.96,
-      "confirmed": true
+      "latest": 1405555,
+      "avg_20d": 1447679,
+      "ratio": 0.97,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 3134.11,
-      "ema_200": 3070.72,
+      "ema_50": 3138.07,
+      "ema_200": 3072.35,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 48.9,
+      "rsi_14": 52.2,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 55/100 (MEDIUM)",
-        "Trend (BULLISH) agrees with the forecast",
-        "R:R unfavorable (1:0.16)",
-        "Volume confirms the move"
+        "Conviction 30/100 (LOW)",
+        "Trend (BULLISH) conflicts with the forecast",
+        "R:R unfavorable (1:-0.06)",
+        "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 172500.647936,
-    "pe": 90.9986,
+    "mcap_cr": 171978.0769792,
+    "pe": 90.72292,
     "roe": 27.062,
     "de": 0.29486,
     "sales_growth_yoy": 21.9,
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-18"
+    "Data as of 2026-12-21"
   ],
   "calibration": {
-    "bias_pct": 0.2272,
-    "coverage": 0.1,
+    "bias_pct": 0.2019,
+    "coverage": 0.05,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-18",
+        "target_date": "2026-12-21",
+        "predicted_med": 3201.36,
+        "actual_close": 3235.0,
+        "error_pct": 1.0508,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-16",
         "target_date": "2026-12-17",
@@ -485,20 +495,11 @@
         "error_pct": -0.3704,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-13",
-        "target_date": "2026-11-16",
-        "predicted_med": 3154.63,
-        "actual_close": 3203.699951171875,
-        "error_pct": 1.5555,
-        "in_cone": true,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.32,
-    "directional_accuracy_pct": 55.0,
-    "calibration_pct": 10.0
+    "mae_pct": 1.29,
+    "directional_accuracy_pct": 60.0,
+    "calibration_pct": 5.0
   }
 }

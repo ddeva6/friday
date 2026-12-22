@@ -1,7 +1,7 @@
 {
   "code": "BAJAJFINSV",
   "name": "BAJAJFINSV",
-  "last": 1860.1,
+  "last": 1835.0,
   "hist": [
     2048.05,
     2045.85,
@@ -247,55 +247,56 @@
     1899.5,
     1872.4,
     1855.0,
-    1860.1
+    1860.1,
+    1835.0
   ],
   "med": [
-    1857.0
+    1835.02
   ],
   "up": [
-    1870.98
+    1840.1
   ],
   "lo": [
-    1853.54
+    1826.6
   ],
-  "ret": -0.17,
-  "cone_width_pct": 0.94,
-  "asof": "2026-12-18",
+  "ret": 0.0,
+  "cone_width_pct": 0.74,
+  "asof": "2026-12-21",
   "trading": {
-    "entry": 1860.1,
-    "stop_loss": 1853.54,
-    "exit": 1857.0,
-    "risk": 6.56,
-    "reward": -3.1,
-    "risk_reward": -0.47,
-    "conviction": 25,
+    "entry": 1835.0,
+    "stop_loss": 1826.6,
+    "exit": 1835.02,
+    "risk": 8.4,
+    "reward": 0.02,
+    "risk_reward": 0.0,
+    "conviction": 40,
     "volume": {
-      "latest": 696074,
-      "avg_20d": 1334460,
-      "ratio": 0.52,
+      "latest": 669645,
+      "avg_20d": 1302015,
+      "ratio": 0.51,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 1832.72,
-      "ema_200": 1861.69,
+      "ema_50": 1832.81,
+      "ema_200": 1861.42,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 53.1,
+      "rsi_14": 48.8,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 25/100 (LOW)",
-        "R:R unfavorable (1:-0.47)",
+        "Conviction 40/100 (MEDIUM)",
+        "R:R not available",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 293644.9007616,
-    "pe": 28.820482,
+    "mcap_cr": 290764.4624896,
+    "pe": 28.537773,
     "roe": 15.215999,
     "de": 2.81687,
     "sales_growth_yoy": 17.2,
@@ -304,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-18"
+    "Data as of 2026-12-21"
   ],
   "calibration": {
-    "bias_pct": -0.0976,
-    "coverage": 0.3,
+    "bias_pct": -0.2185,
+    "coverage": 0.25,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-18",
+        "target_date": "2026-12-21",
+        "predicted_med": 1857.0,
+        "actual_close": 1835.0,
+        "error_pct": -1.1847,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-16",
         "target_date": "2026-12-17",
@@ -484,20 +494,11 @@
         "error_pct": -0.587,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-16",
-        "target_date": "2026-11-17",
-        "predicted_med": 1848.0,
-        "actual_close": 1870.800048828125,
-        "error_pct": 1.2338,
-        "in_cone": true,
-        "direction_correct": false
       }
     ],
     "n": 20,
     "mae_pct": 1.23,
-    "directional_accuracy_pct": 50.0,
-    "calibration_pct": 30.0
+    "directional_accuracy_pct": 55.0,
+    "calibration_pct": 25.0
   }
 }

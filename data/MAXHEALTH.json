@@ -1,7 +1,7 @@
 {
   "code": "MAXHEALTH",
   "name": "MAXHEALTH",
-  "last": 1142.9,
+  "last": 1136.5,
   "hist": [
     1075.69,
     1073.29,
@@ -247,47 +247,48 @@
     1096.4,
     1106.5,
     1127.0,
-    1142.9
+    1142.9,
+    1136.5
   ],
   "med": [
-    1142.25
+    1132.94
   ],
   "up": [
-    1183.01
+    1165.0
   ],
   "lo": [
-    1165.79
+    1152.92
   ],
-  "ret": -0.06,
-  "cone_width_pct": 1.51,
-  "asof": "2026-12-18",
+  "ret": -0.31,
+  "cone_width_pct": 1.06,
+  "asof": "2026-12-21",
   "trading": {
-    "entry": 1142.9,
-    "stop_loss": 1165.79,
-    "exit": 1142.25,
-    "risk": -22.89,
-    "reward": -0.65,
+    "entry": 1136.5,
+    "stop_loss": 1152.92,
+    "exit": 1132.94,
+    "risk": -16.42,
+    "reward": -3.56,
     "risk_reward": 0.0,
-    "conviction": 30,
+    "conviction": 40,
     "volume": {
-      "latest": 1950443,
-      "avg_20d": 2731401,
-      "ratio": 0.71,
+      "latest": 1673435,
+      "avg_20d": 2692405,
+      "ratio": 0.62,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 1024.1,
-      "ema_200": 1017.07,
+      "ema_50": 1028.51,
+      "ema_200": 1018.26,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 71.2,
-      "label": "OVERBOUGHT"
+      "rsi_14": 69.1,
+      "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 30/100 (LOW)",
+        "Conviction 40/100 (MEDIUM)",
         "Trend (BULLISH) conflicts with the forecast",
         "R:R not available",
         "Volume does not confirm the move"
@@ -295,8 +296,8 @@
     }
   },
   "fundamentals": {
-    "mcap_cr": 110662.5691648,
-    "pe": 79.30914,
+    "mcap_cr": 110029.6617984,
+    "pe": 79.97169,
     "roe": 12.791,
     "de": 0.32905,
     "sales_growth_yoy": 20.3,
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-18"
+    "Data as of 2026-12-21"
   ],
   "calibration": {
-    "bias_pct": 0.914,
+    "bias_pct": 0.5549,
     "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-18",
+        "target_date": "2026-12-21",
+        "predicted_med": 1142.25,
+        "actual_close": 1136.5,
+        "error_pct": -0.5034,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-16",
         "target_date": "2026-12-17",
@@ -485,20 +495,11 @@
         "error_pct": 2.5986,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-13",
-        "target_date": "2026-11-16",
-        "predicted_med": 946.69,
-        "actual_close": 1009.9000244140625,
-        "error_pct": 6.677,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.66,
-    "directional_accuracy_pct": 65.0,
+    "mae_pct": 1.35,
+    "directional_accuracy_pct": 70.0,
     "calibration_pct": 15.0
   }
 }

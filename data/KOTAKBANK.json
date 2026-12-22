@@ -1,7 +1,7 @@
 {
   "code": "KOTAKBANK",
   "name": "KOTAKBANK",
-  "last": 520.85,
+  "last": 522.0,
   "hist": [
     429.2,
     431.79,
@@ -247,56 +247,57 @@
     516.2,
     517.0,
     518.9,
-    520.85
+    520.85,
+    522.0
   ],
   "med": [
-    520.67
+    522.23
   ],
   "up": [
-    527.01
+    528.87
   ],
   "lo": [
-    520.27
+    524.45
   ],
-  "ret": -0.03,
-  "cone_width_pct": 1.29,
-  "asof": "2026-12-18",
+  "ret": 0.04,
+  "cone_width_pct": 0.85,
+  "asof": "2026-12-21",
   "trading": {
-    "entry": 520.85,
-    "stop_loss": 520.27,
-    "exit": 520.67,
-    "risk": 0.58,
-    "reward": -0.18,
-    "risk_reward": -0.31,
-    "conviction": 30,
+    "entry": 522.0,
+    "stop_loss": 524.45,
+    "exit": 522.23,
+    "risk": -2.45,
+    "reward": 0.23,
+    "risk_reward": 0.0,
+    "conviction": 50,
     "volume": {
-      "latest": 14090559,
-      "avg_20d": 14994187,
+      "latest": 14077188,
+      "avg_20d": 15022008,
       "ratio": 0.94,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 486.37,
-      "ema_200": 435.87,
+      "ema_50": 487.77,
+      "ema_200": 436.73,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 61.3,
+      "rsi_14": 61.9,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 30/100 (LOW)",
-        "Trend (BULLISH) conflicts with the forecast",
-        "R:R unfavorable (1:-0.31)",
+        "Conviction 50/100 (MEDIUM)",
+        "Trend (BULLISH) agrees with the forecast",
+        "R:R not available",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 519399.9581184,
-    "pe": 24.099724,
+    "mcap_cr": 511688.572928,
+    "pe": 23.829935,
     "roe": 11.834999999999999,
     "de": "N/A",
     "sales_growth_yoy": 20.7,
@@ -305,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-18"
+    "Data as of 2026-12-21"
   ],
   "calibration": {
-    "bias_pct": 0.3254,
-    "coverage": 0.1,
+    "bias_pct": 0.2579,
+    "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-18",
+        "target_date": "2026-12-21",
+        "predicted_med": 520.67,
+        "actual_close": 522.0,
+        "error_pct": 0.2554,
+        "in_cone": true,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-16",
         "target_date": "2026-12-17",
@@ -485,20 +495,11 @@
         "error_pct": 1.1493,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-13",
-        "target_date": "2026-11-16",
-        "predicted_med": 486.4,
-        "actual_close": 494.20001220703125,
-        "error_pct": 1.6036,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.14,
+    "mae_pct": 1.07,
     "directional_accuracy_pct": 60.0,
-    "calibration_pct": 10.0
+    "calibration_pct": 15.0
   }
 }
