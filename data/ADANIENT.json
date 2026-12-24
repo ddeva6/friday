@@ -1,9 +1,8 @@
 {
   "code": "ADANIENT",
   "name": "ADANIENT",
-  "last": 2268.3,
+  "last": 2260.0,
   "hist": [
-    2247.79,
     2221.71,
     2228.9,
     2202.22,
@@ -248,41 +247,42 @@
     2401.7,
     2385.8,
     2265.8,
-    2268.3
+    2268.3,
+    2260.0
   ],
   "med": [
-    2283.92
+    2273.24
   ],
   "up": [
-    2205.72
+    2199.36
   ],
   "lo": [
-    2186.48
+    2178.4
   ],
-  "ret": 0.69,
-  "cone_width_pct": 0.85,
-  "asof": "2026-12-22",
+  "ret": 0.59,
+  "cone_width_pct": 0.93,
+  "asof": "2026-12-23",
   "trading": {
-    "entry": 2268.3,
-    "stop_loss": 2186.48,
-    "exit": 2283.92,
-    "risk": 81.82,
-    "reward": 15.62,
-    "risk_reward": 0.19,
+    "entry": 2260.0,
+    "stop_loss": 2178.4,
+    "exit": 2273.24,
+    "risk": 81.6,
+    "reward": 13.24,
+    "risk_reward": 0.16,
     "conviction": 15,
     "volume": {
-      "latest": 3399544,
-      "avg_20d": 5588436,
-      "ratio": 0.61,
+      "latest": 1501718,
+      "avg_20d": 5691379,
+      "ratio": 0.26,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 2604.79,
-      "ema_200": 2654.64,
+      "ema_50": 2591.27,
+      "ema_200": 2648.48,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 17.1,
+      "rsi_14": 16.8,
       "label": "OVERSOLD"
     },
     "verdict": {
@@ -290,14 +290,14 @@
       "reasons": [
         "Conviction 15/100 (LOW)",
         "Trend (BEARISH) conflicts with the forecast",
-        "R:R unfavorable (1:0.19)",
+        "R:R unfavorable (1:0.16)",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 305941.315584,
-    "pe": 48.17736,
+    "mcap_cr": 309569.2836864,
+    "pe": 48.74867,
     "roe": 6.436,
     "de": 1.13711,
     "sales_growth_yoy": 75.1,
@@ -306,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-22"
+    "Data as of 2026-12-23"
   ],
   "calibration": {
-    "bias_pct": -1.157,
+    "bias_pct": -1.1028,
     "coverage": 0.35,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-22",
+        "target_date": "2026-12-23",
+        "predicted_med": 2283.92,
+        "actual_close": 2260.0,
+        "error_pct": -1.0473,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-21",
         "target_date": "2026-12-22",
@@ -486,20 +495,11 @@
         "error_pct": 0.4806,
         "in_cone": true,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-17",
-        "target_date": "2026-11-18",
-        "predicted_med": 2742.66,
-        "actual_close": 2684.199951171875,
-        "error_pct": -2.1315,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.21,
-    "directional_accuracy_pct": 30.0,
+    "mae_pct": 1.16,
+    "directional_accuracy_pct": 25.0,
     "calibration_pct": 35.0
   }
 }

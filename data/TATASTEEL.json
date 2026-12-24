@@ -1,9 +1,8 @@
 {
   "code": "TATASTEEL",
   "name": "TATASTEEL",
-  "last": 159.6,
+  "last": 159.32,
   "hist": [
-    167.45,
     166.63,
     165.7,
     168.82,
@@ -248,56 +247,57 @@
     162.11,
     163.04,
     160.91,
-    159.6
+    159.6,
+    159.32
   ],
   "med": [
-    159.09
+    158.94
   ],
   "up": [
-    157.69
+    157.58
   ],
   "lo": [
-    156.27
+    156.52
   ],
-  "ret": -0.32,
-  "cone_width_pct": 0.89,
-  "asof": "2026-12-22",
+  "ret": -0.24,
+  "cone_width_pct": 0.67,
+  "asof": "2026-12-23",
   "trading": {
-    "entry": 159.6,
-    "stop_loss": 156.27,
-    "exit": 159.09,
-    "risk": 3.33,
-    "reward": -0.51,
-    "risk_reward": -0.15,
-    "conviction": 50,
+    "entry": 159.32,
+    "stop_loss": 156.52,
+    "exit": 158.94,
+    "risk": 2.8,
+    "reward": -0.38,
+    "risk_reward": -0.14,
+    "conviction": 60,
     "volume": {
-      "latest": 13419304,
-      "avg_20d": 40980636,
-      "ratio": 0.33,
+      "latest": 9729006,
+      "avg_20d": 33209405,
+      "ratio": 0.29,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 170.05,
-      "ema_200": 180.58,
+      "ema_50": 169.63,
+      "ema_200": 180.3,
       "label": "BEARISH"
     },
     "momentum": {
-      "rsi_14": 37.4,
+      "rsi_14": 37.0,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 50/100 (MEDIUM)",
+        "Conviction 60/100 (MEDIUM)",
         "Trend (BEARISH) agrees with the forecast",
-        "R:R unfavorable (1:-0.15)",
+        "R:R unfavorable (1:-0.14)",
         "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 198701.4033408,
-    "pe": 16.805908,
+    "mcap_cr": 197566.464,
+    "pe": 16.709917,
     "roe": 11.686,
     "de": 0.96863,
     "sales_growth_yoy": 11.5,
@@ -306,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-22"
+    "Data as of 2026-12-23"
   ],
   "calibration": {
-    "bias_pct": -0.8176,
+    "bias_pct": -0.7242,
     "coverage": 0.2,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-22",
+        "target_date": "2026-12-23",
+        "predicted_med": 159.09,
+        "actual_close": 159.32000732421875,
+        "error_pct": 0.1446,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-21",
         "target_date": "2026-12-22",
@@ -486,20 +495,11 @@
         "error_pct": 0.4777,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-17",
-        "target_date": "2026-11-18",
-        "predicted_med": 182.14,
-        "actual_close": 179.0,
-        "error_pct": -1.7239,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.44,
-    "directional_accuracy_pct": 65.0,
+    "mae_pct": 1.36,
+    "directional_accuracy_pct": 70.0,
     "calibration_pct": 20.0
   }
 }

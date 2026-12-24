@@ -1,9 +1,8 @@
 {
   "code": "NIFTYFMCG",
   "name": "Nifty FMCG",
-  "last": 48556.65,
+  "last": 48589.85,
   "hist": [
-    55348.65,
     55113.75,
     55132.05,
     55192.45,
@@ -245,49 +244,51 @@
     48712.3,
     48883.05,
     49103.9,
-    48556.65
+    48556.65,
+    48290.85,
+    48589.85
   ],
   "med": [
-    48518.93
+    48616.77
   ],
   "up": [
-    48447.33
+    48835.43
   ],
   "lo": [
-    48195.89
+    48373.83
   ],
-  "ret": -0.08,
-  "cone_width_pct": 0.52,
-  "asof": "2026-12-21",
+  "ret": 0.06,
+  "cone_width_pct": 0.95,
+  "asof": "2026-12-23",
   "trading": {
-    "entry": 48556.65,
-    "stop_loss": 48195.89,
-    "exit": 48518.93,
-    "risk": 360.76,
-    "reward": -37.72,
-    "risk_reward": -0.1,
-    "conviction": 55,
+    "entry": 48589.85,
+    "stop_loss": 48373.83,
+    "exit": 48616.77,
+    "risk": 216.02,
+    "reward": 26.92,
+    "risk_reward": 0.12,
+    "conviction": 50,
     "volume": {
-      "latest": 48600,
-      "avg_20d": 45165,
-      "ratio": 1.08,
-      "confirmed": true
+      "latest": 30700,
+      "avg_20d": 44280,
+      "ratio": 0.69,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 47708.83,
-      "ema_200": 48489.11,
+      "ema_50": 47765.3,
+      "ema_200": 48467.69,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 51.7,
+      "rsi_14": 52.1,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 55/100 (MEDIUM)",
-        "R:R unfavorable (1:-0.10)",
-        "Volume confirms the move"
+        "Conviction 50/100 (MEDIUM)",
+        "R:R unfavorable (1:0.12)",
+        "Volume does not confirm the move"
       ]
     }
   },
@@ -302,16 +303,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-21"
+    "Data as of 2026-12-23"
   ],
   "calibration": {
-    "bias_pct": 0.1012,
-    "coverage": 0.2,
+    "bias_pct": 0.0735,
+    "coverage": 0.25,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-21",
+        "target_date": "2026-12-22",
+        "predicted_med": 48518.93,
+        "actual_close": 48290.8515625,
+        "error_pct": -0.4701,
+        "in_cone": true,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-18",
         "target_date": "2026-12-21",
@@ -482,20 +492,11 @@
         "error_pct": 2.2076,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-17",
-        "target_date": "2026-11-18",
-        "predicted_med": 47529.49,
-        "actual_close": 47569.1015625,
-        "error_pct": 0.0833,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 0.78,
+    "mae_pct": 0.8,
     "directional_accuracy_pct": 70.0,
-    "calibration_pct": 20.0
+    "calibration_pct": 25.0
   }
 }

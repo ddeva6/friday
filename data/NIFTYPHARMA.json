@@ -1,9 +1,8 @@
 {
   "code": "NIFTYPHARMA",
   "name": "Nifty Pharma",
-  "last": 31227.5,
+  "last": 31650.4,
   "hist": [
-    22875.1,
     22757.4,
     22684.65,
     22578.3,
@@ -245,50 +244,52 @@
     30808.05,
     31231.5,
     31693.9,
-    31227.5
+    31227.5,
+    31460.85,
+    31650.4
   ],
   "med": [
-    31200.08
+    31611.49
   ],
   "up": [
-    31719.44
+    32167.07
   ],
   "lo": [
-    31554.9
+    32039.59
   ],
-  "ret": -0.09,
-  "cone_width_pct": 0.53,
-  "asof": "2026-12-21",
+  "ret": -0.12,
+  "cone_width_pct": 0.4,
+  "asof": "2026-12-23",
   "trading": {
-    "entry": 31227.5,
-    "stop_loss": 31554.9,
-    "exit": 31200.08,
-    "risk": -327.4,
-    "reward": -27.42,
+    "entry": 31650.4,
+    "stop_loss": 32039.59,
+    "exit": 31611.49,
+    "risk": -389.19,
+    "reward": -38.91,
     "risk_reward": 0.0,
-    "conviction": 35,
+    "conviction": 30,
     "volume": {
-      "latest": 32262800,
-      "avg_20d": 28760750,
-      "ratio": 1.12,
-      "confirmed": true
+      "latest": 21361900,
+      "avg_20d": 30125420,
+      "ratio": 0.71,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 28835.01,
-      "ema_200": 26267.67,
+      "ema_50": 29044.35,
+      "ema_200": 26362.13,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 71.1,
+      "rsi_14": 74.3,
       "label": "OVERBOUGHT"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 35/100 (LOW)",
+        "Conviction 30/100 (LOW)",
         "Trend (BULLISH) conflicts with the forecast",
         "R:R not available",
-        "Volume confirms the move"
+        "Volume does not confirm the move"
       ]
     }
   },
@@ -303,16 +304,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-21"
+    "Data as of 2026-12-23"
   ],
   "calibration": {
-    "bias_pct": 0.5514,
+    "bias_pct": 0.5984,
     "coverage": 0.05,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-21",
+        "target_date": "2026-12-22",
+        "predicted_med": 31200.08,
+        "actual_close": 31460.849609375,
+        "error_pct": 0.8358,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-18",
         "target_date": "2026-12-21",
@@ -483,20 +493,11 @@
         "error_pct": 0.3141,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-17",
-        "target_date": "2026-11-18",
-        "predicted_med": 28230.03,
-        "actual_close": 28200.5,
-        "error_pct": -0.1046,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 0.82,
-    "directional_accuracy_pct": 60.0,
+    "mae_pct": 0.85,
+    "directional_accuracy_pct": 55.0,
     "calibration_pct": 5.0
   }
 }

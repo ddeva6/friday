@@ -1,9 +1,8 @@
 {
   "code": "APOLLOHOSP",
   "name": "APOLLOHOSP",
-  "last": 9611.5,
+  "last": 9484.5,
   "hist": [
-    7055.91,
     7154.16,
     7138.2,
     7066.88,
@@ -248,56 +247,57 @@
     9575.5,
     9628.0,
     9596.0,
-    9611.5
+    9611.5,
+    9484.5
   ],
   "med": [
-    9605.07
+    9508.84
   ],
   "up": [
-    9750.67
+    9605.32
   ],
   "lo": [
-    9686.63
+    9539.36
   ],
-  "ret": -0.07,
-  "cone_width_pct": 0.67,
-  "asof": "2026-12-22",
+  "ret": 0.26,
+  "cone_width_pct": 0.7,
+  "asof": "2026-12-23",
   "trading": {
-    "entry": 9611.5,
-    "stop_loss": 9686.63,
-    "exit": 9605.07,
-    "risk": -75.13,
-    "reward": -6.43,
+    "entry": 9484.5,
+    "stop_loss": 9539.36,
+    "exit": 9508.84,
+    "risk": -54.86,
+    "reward": 24.34,
     "risk_reward": 0.0,
-    "conviction": 15,
+    "conviction": 40,
     "volume": {
-      "latest": 222926,
-      "avg_20d": 380919,
-      "ratio": 0.59,
-      "confirmed": false
+      "latest": 416006,
+      "avg_20d": 352531,
+      "ratio": 1.18,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 8985.97,
-      "ema_200": 8418.31,
+      "ema_50": 9005.52,
+      "ema_200": 8437.31,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 70.2,
-      "label": "OVERBOUGHT"
+      "rsi_14": 61.9,
+      "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 15/100 (LOW)",
-        "Trend (BULLISH) conflicts with the forecast",
+        "Conviction 40/100 (MEDIUM)",
+        "Trend (BULLISH) agrees with the forecast",
         "R:R not available",
-        "Volume does not confirm the move"
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
-    "mcap_cr": 136372.55168,
-    "pe": 60.64646,
+    "mcap_cr": 135984.3426304,
+    "pe": 60.473816,
     "roe": 22.528000000000002,
     "de": 0.73041,
     "sales_growth_yoy": 20.8,
@@ -306,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-22"
+    "Data as of 2026-12-23"
   ],
   "calibration": {
-    "bias_pct": 0.4183,
+    "bias_pct": 0.4097,
     "coverage": 0.1,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-22",
+        "target_date": "2026-12-23",
+        "predicted_med": 9605.07,
+        "actual_close": 9484.5,
+        "error_pct": -1.2553,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-21",
         "target_date": "2026-12-22",
@@ -486,20 +495,11 @@
         "error_pct": 4.8288,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-18",
-        "target_date": "2026-11-19",
-        "predicted_med": 8833.76,
-        "actual_close": 8738.0,
-        "error_pct": -1.084,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 0.91,
-    "directional_accuracy_pct": 30.0,
+    "mae_pct": 0.92,
+    "directional_accuracy_pct": 35.0,
     "calibration_pct": 10.0
   }
 }
