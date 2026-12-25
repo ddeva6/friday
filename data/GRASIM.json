@@ -1,9 +1,8 @@
 {
   "code": "GRASIM",
   "name": "GRASIM",
-  "last": 3103.0,
+  "last": 3123.4,
   "hist": [
-    2818.12,
     2808.95,
     2833.57,
     2832.87,
@@ -248,49 +247,50 @@
     3136.8,
     3109.8,
     3061.5,
-    3103.0
+    3103.0,
+    3123.4
   ],
   "med": [
-    3106.42
+    3125.73
   ],
   "up": [
-    3116.2
+    3148.13
   ],
   "lo": [
-    3088.0
+    3121.75
   ],
-  "ret": 0.11,
-  "cone_width_pct": 0.91,
-  "asof": "2026-12-23",
+  "ret": 0.07,
+  "cone_width_pct": 0.84,
+  "asof": "2026-12-24",
   "trading": {
-    "entry": 3103.0,
-    "stop_loss": 3088.0,
-    "exit": 3106.42,
-    "risk": 15.0,
-    "reward": 3.42,
-    "risk_reward": 0.23,
-    "conviction": 40,
+    "entry": 3123.4,
+    "stop_loss": 3121.75,
+    "exit": 3125.73,
+    "risk": 1.65,
+    "reward": 2.33,
+    "risk_reward": 1.41,
+    "conviction": 55,
     "volume": {
-      "latest": 781161,
-      "avg_20d": 613836,
-      "ratio": 1.27,
+      "latest": 752209,
+      "avg_20d": 621999,
+      "ratio": 1.21,
       "confirmed": true
     },
     "trend": {
-      "ema_50": 3100.34,
+      "ema_50": 3101.25,
       "ema_200": 3044.75,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 49.5,
+      "rsi_14": 51.6,
       "label": "NEUTRAL"
     },
     "verdict": {
-      "label": "CAUTION",
+      "label": "NEUTRAL",
       "reasons": [
-        "Conviction 40/100 (MEDIUM)",
+        "Conviction 55/100 (MEDIUM)",
         "Trend (BULLISH) agrees with the forecast",
-        "R:R unfavorable (1:0.23)",
+        "R:R favorable (1:1.41)",
         "Volume confirms the move"
       ]
     }
@@ -306,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-23"
+    "Data as of 2026-12-24"
   ],
   "calibration": {
-    "bias_pct": 0.0602,
+    "bias_pct": 0.0359,
     "coverage": 0.05,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-23",
+        "target_date": "2026-12-24",
+        "predicted_med": 3106.42,
+        "actual_close": 3123.39990234375,
+        "error_pct": 0.5466,
+        "in_cone": false,
+        "direction_correct": true
+      },
       {
         "asof_date": "2026-12-22",
         "target_date": "2026-12-23",
@@ -486,19 +495,10 @@
         "error_pct": -0.5256,
         "in_cone": false,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-18",
-        "target_date": "2026-11-19",
-        "predicted_med": 3079.28,
-        "actual_close": 3111.10009765625,
-        "error_pct": 1.0334,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.25,
+    "mae_pct": 1.23,
     "directional_accuracy_pct": 45.0,
     "calibration_pct": 5.0
   }

@@ -1,9 +1,8 @@
 {
   "code": "BHARTIARTL",
   "name": "BHARTIARTL",
-  "last": 1990.0,
+  "last": 1940.0,
   "hist": [
-    2097.3,
     2079.23,
     2055.73,
     2073.7,
@@ -248,55 +247,56 @@
     2002.4,
     2016.9,
     1990.0,
-    1990.0
+    1990.0,
+    1940.0
   ],
   "med": [
-    1993.69
+    1947.42
   ],
   "up": [
-    1991.17
+    1923.72
   ],
   "lo": [
-    1972.73
+    1909.18
   ],
-  "ret": 0.19,
-  "cone_width_pct": 0.93,
-  "asof": "2026-12-23",
+  "ret": 0.38,
+  "cone_width_pct": 0.75,
+  "asof": "2026-12-24",
   "trading": {
-    "entry": 1990.0,
-    "stop_loss": 1972.73,
-    "exit": 1993.69,
-    "risk": 17.27,
-    "reward": 3.69,
-    "risk_reward": 0.21,
-    "conviction": 40,
+    "entry": 1940.0,
+    "stop_loss": 1909.18,
+    "exit": 1947.42,
+    "risk": 30.82,
+    "reward": 7.42,
+    "risk_reward": 0.24,
+    "conviction": 30,
     "volume": {
-      "latest": 5043776,
-      "avg_20d": 6326110,
-      "ratio": 0.8,
-      "confirmed": false
+      "latest": 6523761,
+      "avg_20d": 6229071,
+      "ratio": 1.05,
+      "confirmed": true
     },
     "trend": {
-      "ema_50": 2010.36,
-      "ema_200": 1949.25,
+      "ema_50": 2007.6,
+      "ema_200": 1947.61,
       "label": "WEAKENING"
     },
     "momentum": {
-      "rsi_14": 41.9,
+      "rsi_14": 35.0,
       "label": "NEUTRAL"
     },
     "verdict": {
       "label": "CAUTION",
       "reasons": [
-        "Conviction 40/100 (MEDIUM)",
-        "R:R unfavorable (1:0.21)",
-        "Volume does not confirm the move"
+        "Conviction 30/100 (LOW)",
+        "R:R unfavorable (1:0.24)",
+        "Volume confirms the move"
       ]
     }
   },
   "fundamentals": {
     "mcap_cr": 1210452.9608704,
-    "pe": 38.65312,
+    "pe": 38.877754,
     "roe": 21.389,
     "de": 1.0002,
     "sales_growth_yoy": 16.7,
@@ -305,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-23"
+    "Data as of 2026-12-24"
   ],
   "calibration": {
-    "bias_pct": -0.3011,
+    "bias_pct": -0.4571,
     "coverage": 0.25,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-23",
+        "target_date": "2026-12-24",
+        "predicted_med": 1993.69,
+        "actual_close": 1940.0,
+        "error_pct": -2.693,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-22",
         "target_date": "2026-12-23",
@@ -485,20 +494,11 @@
         "error_pct": 0.7424,
         "in_cone": false,
         "direction_correct": true
-      },
-      {
-        "asof_date": "2026-11-18",
-        "target_date": "2026-11-19",
-        "predicted_med": 2134.9,
-        "actual_close": 2144.0,
-        "error_pct": 0.4262,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 0.96,
-    "directional_accuracy_pct": 55.0,
+    "mae_pct": 1.07,
+    "directional_accuracy_pct": 50.0,
     "calibration_pct": 25.0
   }
 }

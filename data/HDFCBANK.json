@@ -1,9 +1,8 @@
 {
   "code": "HDFCBANK",
   "name": "HDFCBANK",
-  "last": 865.0,
+  "last": 859.8,
   "hist": [
-    980.98,
     975.96,
     975.56,
     974.78,
@@ -248,41 +247,42 @@
     876.45,
     868.45,
     864.7,
-    865.0
+    865.0,
+    859.8
   ],
   "med": [
-    865.8
+    860.67
   ],
   "up": [
-    872.56
+    864.31
   ],
   "lo": [
-    866.18
+    858.83
   ],
-  "ret": 0.09,
-  "cone_width_pct": 0.74,
-  "asof": "2026-12-23",
+  "ret": 0.1,
+  "cone_width_pct": 0.64,
+  "asof": "2026-12-24",
   "trading": {
-    "entry": 865.0,
-    "stop_loss": 866.18,
-    "exit": 865.8,
-    "risk": -1.18,
-    "reward": 0.8,
-    "risk_reward": 0.0,
+    "entry": 859.8,
+    "stop_loss": 858.83,
+    "exit": 860.67,
+    "risk": 0.97,
+    "reward": 0.87,
+    "risk_reward": 0.9,
     "conviction": 50,
     "volume": {
-      "latest": 19735004,
-      "avg_20d": 29292003,
-      "ratio": 0.67,
+      "latest": 15537659,
+      "avg_20d": 27869387,
+      "ratio": 0.56,
       "confirmed": false
     },
     "trend": {
-      "ema_50": 817.44,
-      "ema_200": 799.63,
+      "ema_50": 819.1,
+      "ema_200": 799.8,
       "label": "BULLISH"
     },
     "momentum": {
-      "rsi_14": 59.5,
+      "rsi_14": 56.4,
       "label": "NEUTRAL"
     },
     "verdict": {
@@ -290,7 +290,7 @@
       "reasons": [
         "Conviction 50/100 (MEDIUM)",
         "Trend (BULLISH) agrees with the forecast",
-        "R:R not available",
+        "R:R unfavorable (1:0.90)",
         "Volume does not confirm the move"
       ]
     }
@@ -306,16 +306,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-23"
+    "Data as of 2026-12-24"
   ],
   "calibration": {
-    "bias_pct": 0.2818,
+    "bias_pct": 0.1534,
     "coverage": 0.15,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-23",
+        "target_date": "2026-12-24",
+        "predicted_med": 865.8,
+        "actual_close": 859.7999877929688,
+        "error_pct": -0.693,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-22",
         "target_date": "2026-12-23",
@@ -486,19 +495,10 @@
         "error_pct": 3.1104,
         "in_cone": true,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-18",
-        "target_date": "2026-11-19",
-        "predicted_med": 806.67,
-        "actual_close": 821.7999877929688,
-        "error_pct": 1.8756,
-        "in_cone": false,
-        "direction_correct": false
       }
     ],
     "n": 20,
-    "mae_pct": 1.11,
+    "mae_pct": 1.05,
     "directional_accuracy_pct": 60.0,
     "calibration_pct": 15.0
   }

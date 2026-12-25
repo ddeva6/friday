@@ -1,9 +1,8 @@
 {
   "code": "MARUTI",
   "name": "MARUTI",
-  "last": 13450.0,
+  "last": 13231.0,
   "hist": [
-    16536.92,
     16430.98,
     16377.52,
     16481.48,
@@ -248,55 +247,56 @@
     13576.0,
     13639.0,
     13625.0,
-    13450.0
+    13450.0,
+    13231.0
   ],
   "med": [
-    13500.15
+    13261.1
   ],
   "up": [
-    13551.65
+    13236.42
   ],
   "lo": [
-    13436.47
+    13113.42
   ],
-  "ret": 0.37,
-  "cone_width_pct": 0.86,
-  "asof": "2026-12-23",
+  "ret": 0.23,
+  "cone_width_pct": 0.93,
+  "asof": "2026-12-24",
   "trading": {
-    "entry": 13450.0,
-    "stop_loss": 13436.47,
-    "exit": 13500.15,
-    "risk": 13.53,
-    "reward": 50.15,
-    "risk_reward": 3.71,
-    "conviction": 70,
+    "entry": 13231.0,
+    "stop_loss": 13113.42,
+    "exit": 13261.1,
+    "risk": 117.58,
+    "reward": 30.1,
+    "risk_reward": 0.26,
+    "conviction": 25,
     "volume": {
-      "latest": 506527,
-      "avg_20d": 383471,
-      "ratio": 1.32,
-      "confirmed": true
+      "latest": 256444,
+      "avg_20d": 372283,
+      "ratio": 0.69,
+      "confirmed": false
     },
     "trend": {
-      "ema_50": 13124.89,
-      "ema_200": 13399.99,
+      "ema_50": 13129.04,
+      "ema_200": 13389.26,
       "label": "RECOVERING"
     },
     "momentum": {
-      "rsi_14": 51.6,
+      "rsi_14": 45.2,
       "label": "NEUTRAL"
     },
     "verdict": {
-      "label": "FAVORABLE",
+      "label": "CAUTION",
       "reasons": [
-        "Conviction 70/100 (HIGH)",
-        "R:R favorable (1:3.71)",
-        "Volume confirms the move"
+        "Conviction 25/100 (LOW)",
+        "R:R unfavorable (1:0.26)",
+        "Volume does not confirm the move"
       ]
     }
   },
   "fundamentals": {
     "mcap_cr": 415986.0375552,
-    "pe": 30.925837,
+    "pe": 30.926558,
     "roe": 12.888,
     "de": 0.0007599999999999999,
     "sales_growth_yoy": 26.0,
@@ -305,16 +305,25 @@
   },
   "status": [
     "Data OK",
-    "Data as of 2026-12-23"
+    "Data as of 2026-12-24"
   ],
   "calibration": {
-    "bias_pct": 0.2372,
+    "bias_pct": -0.2285,
     "coverage": 0.1,
     "cone_scale": 2.0,
     "n": 20
   },
   "accuracy": {
     "history": [
+      {
+        "asof_date": "2026-12-23",
+        "target_date": "2026-12-24",
+        "predicted_med": 13500.15,
+        "actual_close": 13231.0,
+        "error_pct": -1.9937,
+        "in_cone": false,
+        "direction_correct": false
+      },
       {
         "asof_date": "2026-12-22",
         "target_date": "2026-12-23",
@@ -485,20 +494,11 @@
         "error_pct": 3.5313,
         "in_cone": true,
         "direction_correct": false
-      },
-      {
-        "asof_date": "2026-11-18",
-        "target_date": "2026-11-19",
-        "predicted_med": 12661.97,
-        "actual_close": 13589.0,
-        "error_pct": 7.3214,
-        "in_cone": false,
-        "direction_correct": true
       }
     ],
     "n": 20,
-    "mae_pct": 1.23,
-    "directional_accuracy_pct": 55.0,
+    "mae_pct": 0.96,
+    "directional_accuracy_pct": 50.0,
     "calibration_pct": 10.0
   }
 }
